@@ -142,6 +142,9 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 .tes figure{margin:0;grid-column:span 2;background:#121211}
 .tes figure:nth-child(-n+2){grid-column:span 3}
 .tes video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#121211}
+.tv{position:relative}
+.snd{position:absolute;right:12px;bottom:12px;min-height:40px;padding:0 16px;border:0;background:rgba(14,14,14,.78);color:var(--cream);font:600 13px/1 var(--sans);cursor:pointer;backdrop-filter:blur(4px)}
+.snd:hover,.snd[aria-pressed=true]{background:var(--gold);color:var(--ink)}
 .tes figcaption{padding:14px 18px 16px;font-size:14px;color:var(--muted-n)}
 @media(max-width:760px){.tes{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);scrollbar-width:none}.tes::-webkit-scrollbar{display:none}.tes figure,.tes figure:nth-child(-n+2){grid-column:auto;scroll-snap-align:start}}
 
@@ -329,14 +332,14 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
       </div>
       <div class="tes-head">
         <h3>Lo que dicen en sesión.</h3>
-        <p>Momentos reales de llamadas con mis clientes.</p>
+        <p>Momentos reales de llamadas con mis clientes. Toca “Activar sonido” para escuchar la música.</p>
       </div>
       <div class="tes" id="tes">
-        <figure><video src="media/testimonios/testimonio-1.mp4" poster="media/testimonios/testimonio-1.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 01</figcaption></figure>
-        <figure><video src="media/testimonios/testimonio-2.mp4" poster="media/testimonios/testimonio-2.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 02</figcaption></figure>
-        <figure><video src="media/testimonios/testimonio-3.mp4" poster="media/testimonios/testimonio-3.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 03</figcaption></figure>
-        <figure><video src="media/testimonios/testimonio-4.mp4" poster="media/testimonios/testimonio-4.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 04</figcaption></figure>
-        <figure><video src="media/testimonios/testimonio-5.mp4" poster="media/testimonios/testimonio-5.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 05</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-1.mp4" poster="media/testimonios/testimonio-1.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 01</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-2.mp4" poster="media/testimonios/testimonio-2.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 02</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-3.mp4" poster="media/testimonios/testimonio-3.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 03</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-4.mp4" poster="media/testimonios/testimonio-4.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 04</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-5.mp4" poster="media/testimonios/testimonio-5.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 05</figcaption></figure>
       </div>
     </div>
   </section>
@@ -515,7 +518,9 @@ window.addEventListener('load',go);
 
 <script>
 (()=>{const vs=document.querySelectorAll('#tes video');if(!('IntersectionObserver' in window)){vs.forEach(v=>{v.preload='metadata';v.play().catch(()=>{})});return}
-const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});vs.forEach(v=>io.observe(v))})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});vs.forEach(v=>io.observe(v))
+document.querySelectorAll('#tes .snd').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');const on=v.muted;vs.forEach(o=>{o.muted=true});document.querySelectorAll('#tes .snd').forEach(o=>{o.setAttribute('aria-pressed','false');o.textContent='Activar sonido';o.setAttribute('aria-label','Activar sonido')});if(on){v.muted=false;v.play().catch(()=>{});b.setAttribute('aria-pressed','true');b.textContent='Silenciar';b.setAttribute('aria-label','Silenciar')}}));
+})();
 </script>
 </body>
 </html>
