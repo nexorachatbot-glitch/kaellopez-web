@@ -162,6 +162,7 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 .prog.alt li::before{background:var(--gold-ink)}
 .prog .btn{align-self:flex-start;margin-top:12px}
 .prog.main .btn{background:var(--gold);color:var(--ink)}.prog.main .btn:hover{background:var(--cream)}
+.prog .ask{font-size:15px;font-weight:500;color:var(--gold)}.prog.alt .ask{color:var(--gold-ink)}
 .prog .note{font-size:15px;opacity:.75}
 @media(max-width:900px){.prog-grid{grid-template-columns:1fr}}
 
@@ -253,7 +254,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <a class="btn" href="#aplicar">Aplicar a la mentoría</a>
         <a class="link" href="/experto">Ver la clase gratis</a>
       </div>
-      <div class="hero-meta"><span><b>Método Claro</b> · 8 semanas</span><span><b>Desde USD 1.500</b></span><span>Medellín, Colombia · online</span></div>
+      <div class="hero-meta"><span><b>Método Claro</b> · 8 semanas</span><span><b>Mentoría privada</b> · 1:1</span><span>Medellín, Colombia · online</span></div>
     </div>
     <div class="hero-media"><img id="hero-img" src="img/kael-hero.jpg" width="1024" height="1536" alt="Kael López con traje negro, rosa en la solapa y reloj dorado" fetchpriority="high"></div>
   </section>
@@ -345,7 +346,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <article class="prog main">
           <h3>Método Claro</h3>
           <p>Programa grupal de ocho semanas para ordenar tu marca desde la raíz y salir al mercado con una oferta clara.</p>
-          <p class="price">USD 2.000<small>Pago único · devolución si la pides antes de 7 días</small></p>
+          <p class="ask">Inversión: te la damos en tu llamada.</p>
           <ul><li>8 sesiones grupales, una por semana</li><li>2 mentorías 1:1, en la primera y la última semana</li><li>Grupo de acompañamiento por WhatsApp</li></ul>
           <a class="btn" href="#aplicar" data-plan="Método Claro">Aplicar a Método Claro</a>
           <p class="note">Cupos limitados por grupo.</p>
@@ -353,7 +354,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <article class="prog alt">
           <h3>Mentoría privada</h3>
           <p>Trabajo directo y exclusivo conmigo, para profesionales y empresarios que quieren escalar.</p>
-          <p class="price">USD 1.500<small>Hasta USD 3.000 según el alcance · sin devolución</small></p>
+          <p class="ask">Inversión: te la damos en tu llamada, según el alcance.</p>
           <ul><li>Sesión de claridad: diagnóstico y dirección</li><li>Sesión de implementación: aplicamos el plan</li><li>Acompañamiento directo entre sesiones</li></ul>
           <a class="btn" href="#aplicar" data-plan="Mentoría privada">Aplicar a la mentoría privada</a>
         </article>
@@ -445,7 +446,7 @@ const S=["Publicas contenido, pero no te llegan clientes.","Tienes experiencia, 
 const W=[["Identidad","Quién eres y qué lugar quieres ocupar en tu mercado."],["Oferta","Qué vendes, a quién y por qué vale lo que cobras."],["Mensaje","Cómo explicarlo para que tu cliente lo entienda en segundos."],["Contenido","Videos que le hablan a tu cliente, no a tus colegas."],["Captación","Un perfil que convierte seguidores en conversaciones."],["Venta","Conversaciones que cierran sin perseguir a nadie."],["Lanzamiento","Sales al mercado con tu oferta nueva, acompañado."],["Escalado","Qué repetir, qué delegar y cómo crecer sin agotarte."]];
 const SI=["Eres coach, consultor, terapeuta, profesional independiente o empresario.","Ya vendes, pero quieres que tu marca te traiga los clientes.","Estás dispuesto a mostrarte y a grabar contenido.","Quieres un método, no más tips sueltos."];
 const NO=["Buscas resultados sin implementar.","Quieres hacerte viral sin un negocio detrás.","No puedes dedicar unas horas cada semana durante 8 semanas.","Todavía no sabes si quieres emprender."];
-const F=[["¿Por qué trabajar contigo y no con otro mentor?","Porque viví el problema: tuve 190 mil vistas y cero ventas. No te doy más tácticas sueltas. Primero ordenamos tu identidad, tu oferta y tu mensaje; después llegan el contenido, la captación y la venta."],["¿Cuánto tiempo necesito cada semana?","Una sesión grupal por semana, más el tiempo que le dediques a implementar lo de esa semana. En la llamada te decimos cuánto necesita tu caso."],["¿Hay devolución?","En Método Claro, sí, si la pides antes de 7 días. La mentoría privada no tiene devolución."],["¿Cómo pago?","Pago único en USD, por link de pago después de revisar tu aplicación."],["¿Es online?","Sí. Las sesiones son online, así que puedes estar en cualquier país."]];
+const F=[["¿Por qué trabajar contigo y no con otro mentor?","Porque viví el problema: tuve 190 mil vistas y cero ventas. No te doy más tácticas sueltas. Primero ordenamos tu identidad, tu oferta y tu mensaje; después llegan el contenido, la captación y la venta."],["¿Cuánto tiempo necesito cada semana?","Una sesión grupal por semana, más el tiempo que le dediques a implementar lo de esa semana. En la llamada te decimos cuánto necesita tu caso."],["¿Hay devolución?","En Método Claro, sí, si la pides antes de 7 días. La mentoría privada no tiene devolución."],["¿Cuánto cuesta y cómo pago?","El valor te lo damos en la llamada, después de revisar tu aplicación y tu caso. Es un pago único, por link de pago."],["¿Es online?","Sí. Las sesiones son online, así que puedes estar en cualquier país."]];
 const $=id=>document.getElementById(id);
 $('checks').innerHTML=S.map((s,i)=>`<li><button class="check" type="button" aria-pressed="false" data-i="${i}"><i aria-hidden="true"></i>${s}</button></li>`).join('');
 $('weeks').innerHTML=W.map(([t,d])=>`<li><h3>${t}</h3><p>${d}</p></li>`).join('');
