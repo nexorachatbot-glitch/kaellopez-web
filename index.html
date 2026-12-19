@@ -411,8 +411,9 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <label for="f-what">¿Qué vendes y a quién?<input id="f-what" name="what" required></label>
         <label for="f-rev">Facturación mensual<select id="f-rev" name="rev"><option>Menos de USD 1.000</option><option>USD 1.000 – 5.000</option><option>USD 5.000 – 15.000</option><option>Más de USD 15.000</option></select></label>
         <label for="f-stop">¿Qué te frena hoy?<textarea id="f-stop" name="stop"></textarea></label>
+        <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <button class="btn" type="submit">Enviar mi aplicación</button>
-        <div class="ok" id="ok"><p>Listo. Falta un paso.</p><p>Toca el botón para enviarnos tu aplicación por WhatsApp.</p><a class="btn" id="ok-link" href="https://wa.me/573189623104" rel="noopener">Enviar por WhatsApp</a></div>
+        <div class="ok" id="ok"><p>Listo, recibimos tu aplicación.</p><p>Para que te respondamos más rápido, envíala también por WhatsApp.</p><a class="btn" id="ok-link" href="https://wa.me/573189623104" rel="noopener">Enviar por WhatsApp</a></div>
         <p class="form-foot">¿Prefieres hablar antes? Escríbeme al WhatsApp +57 318 962 3104.</p>
       </form>
     </div>
@@ -473,6 +474,7 @@ $('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
   const miss=[...f.querySelectorAll('[required]')].find(x=>!x.value.trim());
   if(miss){miss.focus();miss.setAttribute('aria-invalid','true');return}
   const t=`Hola Kael, quiero aplicar.\nNombre: ${f.name.value}\nWhatsApp: ${f.tel.value}\nPrograma: ${f.plan.value}\nQué vendo: ${f.what.value}\nFacturación: ${f.rev.value}\nQué me frena: ${f.stop.value}`;
+  try{fetch('https://script.google.com/macros/s/AKfycbwySyD3JmtS-b7Efjxq-_DzFC1TXIhJ0HW-TKZDdQXRjI7J8OwvIFLi2DVkxi7Kg8GaCQ/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:f.name.value,tel:f.tel.value,plan:f.plan.value,what:f.what.value,rev:f.rev.value,stop:f.stop.value,page:location.href,hp:f.hp.value})}).catch(()=>{})}catch(_){}
   $('ok-link').href='https://wa.me/573189623104?text='+encodeURIComponent(t);$('ok').classList.add('on');$('ok-link').focus()});
 
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
