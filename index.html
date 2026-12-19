@@ -121,6 +121,17 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 .falta{font-size:14px;color:var(--gold-ink);font-weight:500}
 @media(max-width:900px){.case,.more{grid-template-columns:1fr}.slot{aspect-ratio:16/10}}
 
+/* testimonios */
+.tes-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px 64px;margin-top:clamp(96px,12vw,160px)}
+.tes-head h3{font-size:clamp(34px,4vw,60px)}
+.tes-head p{color:var(--muted);max-width:38ch}
+.tes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:48px}
+.tes figure{margin:0;grid-column:span 2;background:#121211}
+.tes figure:nth-child(-n+2){grid-column:span 3}
+.tes video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#121211}
+.tes figcaption{padding:14px 18px 16px;font-size:14px;color:var(--muted-n)}
+@media(max-width:760px){.tes{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);scrollbar-width:none}.tes::-webkit-scrollbar{display:none}.tes figure,.tes figure:nth-child(-n+2){grid-column:auto;scroll-snap-align:start}}
+
 /* para quién */
 .quien-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:64px}
 .quien-grid div{padding:clamp(28px,4vw,52px);background:var(--soft)}
@@ -301,6 +312,17 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
           <p class="who">Kael López, antes de crear Método Claro</p>
         </div>
       </div>
+      <div class="tes-head">
+        <h3>Lo que dicen en sesión.</h3>
+        <p>Momentos reales de llamadas con mis clientes.</p>
+      </div>
+      <div class="tes" id="tes">
+        <figure><video src="media/testimonios/testimonio-1.mp4" poster="media/testimonios/testimonio-1.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 01</figcaption></figure>
+        <figure><video src="media/testimonios/testimonio-2.mp4" poster="media/testimonios/testimonio-2.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 02</figcaption></figure>
+        <figure><video src="media/testimonios/testimonio-3.mp4" poster="media/testimonios/testimonio-3.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 03</figcaption></figure>
+        <figure><video src="media/testimonios/testimonio-4.mp4" poster="media/testimonios/testimonio-4.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 04</figcaption></figure>
+        <figure><video src="media/testimonios/testimonio-5.mp4" poster="media/testimonios/testimonio-5.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video sin audio de una sesión con un cliente de Kael López"></video><figcaption>Testimonio en sesión · 05</figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -472,5 +494,9 @@ window.addEventListener('load',go);
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 
+<script>
+(()=>{const vs=document.querySelectorAll('#tes video');if(!('IntersectionObserver' in window)){vs.forEach(v=>{v.preload='metadata';v.play().catch(()=>{})});return}
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});vs.forEach(v=>io.observe(v))})();
+</script>
 </body>
 </html>
