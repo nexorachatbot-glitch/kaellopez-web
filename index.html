@@ -162,6 +162,15 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 .sobre-copy p{color:var(--muted);max-width:48ch}
 @media(max-width:900px){.sobre-grid{grid-template-columns:1fr}}
 
+/* galería */
+.gal-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px 64px}
+.gal-head p{color:var(--muted);max-width:36ch}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:64px}
+.gal figure{margin:0;overflow:hidden;aspect-ratio:3/4;background:var(--tone)}
+.gal img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.04)}
+@media(max-width:760px){.gal{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);scrollbar-width:none}.gal::-webkit-scrollbar{display:none}.gal figure{scroll-snap-align:start}}
+
 /* aplicar */
 .apl-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,7vw,120px);align-items:start}
 .apl-copy{display:flex;flex-direction:column;gap:28px}
@@ -273,7 +282,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
       <div class="metodo-side">
         <h2 id="met-t" class="h2">Método Claro.</h2>
         <p>Ocho semanas, ocho decisiones en orden. Nada se construye antes de tener clara la base: por eso el contenido llega en la semana cuatro, no en la primera.</p>
-        <div class="shot" data-reveal><img src="img/kael-estudio.jpg" width="1024" height="1536" alt="Retrato de estudio de Kael López con saco negro y camisa blanca" loading="lazy"></div>
+        <div class="shot" data-reveal><img src="img/kael-cuello.jpg" width="1024" height="1536" alt="Kael López de negro, con cuello alto y los brazos cruzados junto a una ventana" loading="lazy"></div>
       </div>
       <ol class="weeks" id="weeks"></ol>
     </div>
@@ -339,6 +348,20 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <p>Cuando por fin me mostré, cometí el error que hoy veo en casi todos mis clientes: tuve 190 mil vistas y no vendí nada. El problema no era el contenido. Era la base: no tenía claro quién era, qué vendía ni a quién.</p>
         <p>Hoy, desde Medellín, ayudo a coaches, consultores, terapeutas y empresarios a ordenar esa base primero. Por eso mi método se llama Claro.</p>
         <a class="link" href="https://instagram.com/soykaellopez" rel="noopener">Sígueme en Instagram · @soykaellopez</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="gal-t">
+    <div class="wrap">
+      <div class="gal-head">
+        <h2 id="gal-t" class="h2">En foco.</h2>
+        <p>Una marca clara también se ve. Así me muestro cuando sé quién soy y a quién le hablo.</p>
+      </div>
+      <div class="gal">
+        <figure data-reveal><img src="img/kael-azul.jpg" width="1024" height="1536" alt="Kael López con traje azul y gafas de aviador, sentado al aire libre" loading="lazy"></figure>
+        <figure data-reveal><img src="img/kael-terraza.jpg" width="853" height="1280" alt="Kael López con saco azul claro y pantalón blanco frente a edificios de Medellín" loading="lazy"></figure>
+        <figure data-reveal><img src="img/kael-halo.jpg" width="853" height="1280" alt="Kael López con saco azul claro sobre fondo negro con luz dorada" loading="lazy"></figure>
       </div>
     </div>
   </section>
