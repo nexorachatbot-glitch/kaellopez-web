@@ -7,6 +7,12 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FYMTTKNXY9"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-FYMTTKNXY9');
+window.klTrack=function(ev,p){try{gtag('event',ev,p||{})}catch(e){}try{if(window.fbq){var m={generate_lead:'Lead',click_agendar:'Schedule',click_whatsapp:'Contact'}[ev];if(m)fbq('track',m,p||{})}}catch(e){}};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a||!a.href)return;var h=a.href;if(h.indexOf('calendar.app.google')>-1||(a.host===location.host&&/^\/agenda\/?$/.test(a.pathname)))klTrack('click_agendar',{link_url:h});else if(h.indexOf('wa.me')>-1)klTrack('click_whatsapp',{link_url:h})},true);
+</script>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -7,6 +7,12 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FYMTTKNXY9"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-FYMTTKNXY9');
+window.klTrack=function(ev,p){try{gtag('event',ev,p||{})}catch(e){}try{if(window.fbq){var m={generate_lead:'Lead',click_agendar:'Schedule',click_whatsapp:'Contact'}[ev];if(m)fbq('track',m,p||{})}}catch(e){}};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a||!a.href)return;var h=a.href;if(h.indexOf('calendar.app.google')>-1||(a.host===location.host&&/^\/agenda\/?$/.test(a.pathname)))klTrack('click_agendar',{link_url:h});else if(h.indexOf('wa.me')>-1)klTrack('click_whatsapp',{link_url:h})},true);
+</script>
 <meta name="description" content="Mentoría de marca personal para coaches, consultores, terapeutas y empresarios que ya venden y quieren que su marca les traiga los clientes. Método Claro, 8 semanas.">
 <meta name="theme-color" content="#0E0E0E">
 <meta property="og:title" content="Kael López · Tu marca, en foco">
@@ -474,6 +480,7 @@ $('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
   const miss=[...f.querySelectorAll('[required]')].find(x=>!x.value.trim());
   if(miss){miss.focus();miss.setAttribute('aria-invalid','true');return}
   const t=`Hola Kael, quiero aplicar.\nNombre: ${f.name.value}\nWhatsApp: ${f.tel.value}\nPrograma: ${f.plan.value}\nQué vendo: ${f.what.value}\nFacturación: ${f.rev.value}\nQué me frena: ${f.stop.value}`;
+  if(window.klTrack)klTrack('generate_lead',{plan:f.plan.value});
   try{fetch('https://script.google.com/macros/s/AKfycbwySyD3JmtS-b7Efjxq-_DzFC1TXIhJ0HW-TKZDdQXRjI7J8OwvIFLi2DVkxi7Kg8GaCQ/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:f.name.value,tel:f.tel.value,plan:f.plan.value,what:f.what.value,rev:f.rev.value,stop:f.stop.value,page:location.href,hp:f.hp.value})}).catch(()=>{})}catch(_){}
   $('ok-link').href='https://wa.me/573189623104?text='+encodeURIComponent(t);$('ok').classList.add('on');$('ok-link').focus()});
 
