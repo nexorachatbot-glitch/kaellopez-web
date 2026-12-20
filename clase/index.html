@@ -124,7 +124,7 @@ footer a{color:#8C877F}
 <footer><div class="wrap">@soykaellopez · <a href="https://kaellopez.com">kaellopez.com</a> · <a href="/privacidad.html">Privacidad</a></div></footer>
 <script>
 var COMUNIDAD='https://chat.whatsapp.com/IRRalgsFrogH5nAbjoBf1q';   // enlace de invitación de la Comunidad de WhatsApp
-var BREVO_FORM='';  // URL del formulario de Brevo (…sibforms.com/serve/…)
+var BREVO_FORM='https://06e47698.sibforms.com/serve/MUIFAIpLZRe9E2ZLjUTo1SQiDT2KEWky6_rYt1ssqWtSJs8GAS1JGb7E3C94hVDfrFHGT8e1F30dLGYBq_hA9moM8ZZ9ay90QnmYwvXfrONNCpLA554I8esPuY42Movdn-tpBWQgkpBfL2ChIMxL3s3s-ryt-GaEmEF0-s7M-UjlZsPK5xEgFfYjLYvsHlSZ4XejLgESO-mTuyr4ZA==';  // URL del formulario de Brevo (…sibforms.com/serve/…)
 var $=function(id){return document.getElementById(id)};
 if(COMUNIDAD)$('comunidad').href=COMUNIDAD;else $('comunidad').style.display='none';
 $('comunidad').addEventListener('click',function(){klTrack('join_comunidad',{content_name:'masterclass-21-ene'})});
@@ -133,7 +133,7 @@ $('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
   if(bad){bad.focus();return}
   if(f.hp.value)return;
   var name=f.name.value.trim(),email=f.email.value.trim(),tel=f.tel.value.trim();
-  if(BREVO_FORM){var b=new URLSearchParams();b.append('FIRSTNAME',name);b.append('EMAIL',email);if(tel)b.append('SMS',tel);b.append('email_address_check','');b.append('locale','es');
+  if(BREVO_FORM){var b=new URLSearchParams();b.append('NOMBRE',name);b.append('EMAIL',email);b.append('email_address_check','');b.append('locale','es');
     try{fetch(BREVO_FORM,{method:'POST',mode:'no-cors',body:b}).catch(function(){})}catch(_){}}
   try{fetch('https://script.google.com/macros/s/AKfycbwySyD3JmtS-b7Efjxq-_DzFC1TXIhJ0HW-TKZDdQXRjI7J8OwvIFLi2DVkxi7Kg8GaCQ/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:name,email:email,tel:tel,plan:'Masterclass 21 ene 2027',what:'',rev:'',stop:'',page:location.href,hp:''})}).catch(function(){})}catch(_){}
   klTrack('generate_lead',{content_name:'masterclass-21-ene'});
