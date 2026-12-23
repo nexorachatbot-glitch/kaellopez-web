@@ -67,6 +67,7 @@ ul.hooks{margin:0;padding-left:20px}ul.hooks li{margin:0 0 8px}
 .lvl{display:inline-block;background:#D4B26A;color:#0E0E0E;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;margin:0 0 14px}
 .demo{background:#3a0d0d;color:#ffb4a8;padding:10px 14px;font-size:14px;margin:0 0 18px}
 .cta{display:grid;gap:10px;margin:26px 0 0}
+@media print{.top,.bar,.cta,.small,.demo{display:none!important}body{background:#fff;color:#111}.card,.pil div{background:#fff;border-color:#ccc}.lead,.pil p{color:#333}}
 @media(max-width:640px){.pil{grid-template-columns:1fr}}
 </style>
 </head><body>
@@ -98,7 +99,7 @@ ul.hooks{margin:0;padding-left:20px}ul.hooks li{margin:0 0 8px}
 
 <div class="screen" id="s-contact">
 <h2>¿A dónde te enviamos <em>tu plan</em>?</h2>
-<p class="hint">Lo verás aquí mismo en un momento y te queda también en tu correo.</p>
+<p class="hint">Lo verás aquí mismo en unos segundos y podrás guardarlo en PDF.</p>
 <form id="cf" novalidate>
 <label for="nombre">Tu nombre</label><input id="nombre" autocomplete="given-name" required maxlength="80">
 <label for="email">Tu correo</label><input id="email" type="email" autocomplete="email" required maxlength="120">
@@ -118,6 +119,7 @@ ul.hooks{margin:0;padding-left:20px}ul.hooks li{margin:0 0 8px}
 <div class="screen" id="s-result">
 <div id="result"></div>
 <div class="cta">
+<button class="btn out" type="button" onclick="window.print()">Guardar mi plan en PDF</button>
 <a class="btn" href="/agenda/" id="go-agenda">Quiero que revisemos mi plan contigo</a>
 <a class="btn out" href="/clase/" id="go-clase">Reservar mi lugar en la clase gratuita</a>
 </div>
