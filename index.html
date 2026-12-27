@@ -90,6 +90,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     "addressRegion": "Antioquia",
     "addressCountry": "CO"
    },
+   "geo": {"@type": "GeoCoordinates", "latitude": 6.2088, "longitude": -75.5677},
    "areaServed": [
     "Colombia",
     "República Dominicana",
@@ -269,6 +270,7 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 .tes video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#121211}
 .tv{position:relative}
 .snd{position:absolute;right:12px;bottom:12px;min-height:40px;padding:0 16px;border:0;background:rgba(14,14,14,.78);color:var(--cream);font:600 13px/1 var(--sans);cursor:pointer;backdrop-filter:blur(4px)}
+.snd::before{content:attr(data-l)}
 .snd:hover,.snd[aria-pressed=true]{background:var(--gold);color:var(--ink)}
 .tes figcaption{padding:14px 18px 16px;font-size:14px;color:var(--muted-n)}
 @media(max-width:760px){.tes{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);scrollbar-width:none}.tes::-webkit-scrollbar{display:none}.tes figure,.tes figure:nth-child(-n+2){grid-column:auto;scroll-snap-align:start}}
@@ -372,6 +374,78 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.lens-word{transition:none}}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Por qué trabajar contigo y no con otro mentor?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Porque viví el problema: muchas vistas y cero ventas. No te doy más tácticas sueltas. Primero ordenamos tu identidad, tu oferta y tu mensaje; después llegan el contenido, la captación y la venta."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cómo me ayuda un mentor de marca personal a tener más presencia en línea?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No te pide publicar más. Primero define contigo quién eres, qué vendes y a quién. Con esa base cada video, perfil y mensaje dice lo mismo, y la gente entiende rápido por qué elegirte."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cómo creo mi estrategia de marca personal con un mentor?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En Método Claro la armamos en 8 semanas: identidad, oferta, mensaje, contenido, captación y venta. Cada semana sales con una parte terminada y una tarea para aplicarla en tu negocio."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Hay mentoría de marca personal online para emprendedores en Colombia?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Trabajo desde Medellín con coaches, consultores, terapeutas y empresarios de Colombia y de otros países. Todo es online: sesiones en vivo, grupo de WhatsApp y mentorías privadas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuánto tiempo necesito cada semana?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Una sesión grupal por semana, más el tiempo que le dediques a implementar lo de esa semana. En la llamada te decimos cuánto necesita tu caso."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Hay devolución?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En Método Claro, sí, si la pides antes de 7 días. La mentoría privada no tiene devolución."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuánto cuesta y cómo pago?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "El valor te lo damos en la llamada, después de revisar tu aplicación y tu caso. Es un pago único, por link de pago."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Es online?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Las sesiones son online, así que puedes estar en cualquier país."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -400,16 +474,16 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
       </div>
       <div class="hero-meta"><span><b>Método Claro</b> · 8 semanas</span><span><b>Mentoría privada</b> · 1:1</span><span>Medellín, Colombia · online</span></div>
     </div>
-    <div class="hero-media"><img id="hero-img" src="img/kael-hero.jpg" width="1024" height="1536" alt="Kael López con traje negro, rosa en la solapa y reloj dorado" fetchpriority="high"></div>
+    <div class="hero-media"><img id="hero-img" src="img/kael-hero.webp" width="1024" height="1536" alt="Kael López, mentor de marca personal en Medellín, con traje negro y rosa en la solapa" fetchpriority="high"></div>
   </section>
 
   <section class="night manifesto" aria-labelledby="man-t">
     <div class="wrap man-grid">
-      <figure class="man-img" data-reveal><img src="img/kael-luz.jpg" width="1024" height="1536" alt="Kael López con traje azul y luz dorada, mirando hacia arriba" loading="lazy"></figure>
+      <figure class="man-img" data-reveal><img src="img/kael-luz.webp" width="1024" height="1536" alt="Kael López con traje azul y luz dorada, mirando hacia arriba" loading="lazy"></figure>
       <div>
       <h2 id="man-t" class="skip">Por qué la claridad primero</h2>
       <p data-read>La mayoría de los negocios con marca personal no se estancan por falta de esfuerzo ni de estrategias. Se estancan porque construyen sobre una base borrosa: quién eres, qué vendes y a quién. Mi trabajo es ponerla en foco.</p>
-      <div class="sign"><img src="img/kael-estudio.jpg" width="1024" height="1536" alt="" loading="lazy"><span><b>Kael López</b>Mentor de marca personal</span></div>
+      <div class="sign"><img src="img/kael-estudio.webp" width="1024" height="1536" alt="Kael López en su estudio de mentoría de marca personal" loading="lazy"><span><b>Kael López</b>Mentor de marca personal</span></div>
       </div>
     </div>
   </section>
@@ -438,7 +512,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
       <div class="metodo-side">
         <h2 id="met-t" class="h2">Método Claro.</h2>
         <p>Ocho semanas, ocho decisiones en orden. Nada se construye antes de tener clara la base: por eso el contenido llega en la semana cuatro, no en la primera.</p>
-        <div class="shot" data-reveal><img src="img/kael-cuello.jpg" width="1024" height="1536" alt="Kael López de negro, con cuello alto y los brazos cruzados junto a una ventana" loading="lazy"></div>
+        <div class="shot" data-reveal><img src="img/kael-cuello.webp" width="1024" height="1536" alt="Kael López, creador del Método Claro de marca personal, con los brazos cruzados junto a una ventana" loading="lazy"></div>
       </div>
       <ol class="weeks" id="weeks"></ol>
     </div>
@@ -459,14 +533,14 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
       </div>
       <div class="tes-head">
         <h3>Lo que dicen en sesión.</h3>
-        <p>Momentos reales de llamadas con mis clientes. Toca “Activar sonido” para escuchar la música.</p>
+        <p>Momentos reales de llamadas con mis clientes. Toca el botón de sonido para escuchar la música.</p>
       </div>
       <div class="tes" id="tes">
-        <figure><div class="tv"><video src="media/testimonios/testimonio-1.mp4" poster="media/testimonios/testimonio-1.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 01</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-2.mp4" poster="media/testimonios/testimonio-2.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 02</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-3.mp4" poster="media/testimonios/testimonio-3.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 03</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-4.mp4" poster="media/testimonios/testimonio-4.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 04</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-5.mp4" poster="media/testimonios/testimonio-5.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido">Activar sonido</button></div><figcaption>Momento en sesión · 05</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-1.mp4" poster="media/testimonios/testimonio-1.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 01</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-2.mp4" poster="media/testimonios/testimonio-2.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 02</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-3.mp4" poster="media/testimonios/testimonio-3.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 03</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-4.mp4" poster="media/testimonios/testimonio-4.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 04</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-5.mp4" poster="media/testimonios/testimonio-5.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 05</figcaption></figure>
       </div>
     </div>
   </section>
@@ -481,7 +555,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
     </div>
   </section>
 
-  <div class="band" aria-hidden="true"><img data-speed src="img/kael-detalle.jpg" width="1024" height="1536" alt="" loading="lazy"></div>
+  <div class="band" aria-hidden="true"><img data-speed src="img/kael-detalle.webp" width="1024" height="1536" alt="" loading="lazy"></div>
 
   <section id="programas" aria-labelledby="pro-t">
     <div class="wrap">
@@ -508,13 +582,13 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
 
   <section class="tone" aria-labelledby="sob-t">
     <div class="wrap sobre-grid">
-      <figure data-reveal><img src="img/kael-medellin.jpg" width="1024" height="1536" alt="Kael López de negro sobre un auto, con el skyline de Medellín detrás" loading="lazy"></figure>
+      <figure data-reveal><img src="img/kael-medellin.webp" width="1024" height="1536" alt="Kael López de negro sobre un auto, con el skyline de Medellín detrás" loading="lazy"></figure>
       <div class="sobre-copy">
         <h2 id="sob-t" class="h2">Hola, soy Kael.</h2>
         <p>Durante años fui la mente maestra detrás: construía la estrategia para que brillara otro y yo no daba la cara. Aprendí a la mala que el que no da la cara no es dueño de nada.</p>
-        <p>Cuando por fin me mostré, cometí el error que hoy veo en casi todos mis clientes: tuve 190 mil vistas y no vendí nada. El problema no era el contenido. Era la base: no tenía claro quién era, qué vendía ni a quién.</p>
+        <p>Cuando por fin me mostré, cometí el error que hoy veo en casi todos mis clientes: un video mío se volvió viral y aun así no vendí nada. El problema no era el contenido. Era la base: no tenía claro quién era, qué vendía ni a quién.</p>
         <p>Hoy, desde Medellín, ayudo a coaches, consultores, terapeutas y empresarios a ordenar esa base primero. Por eso mi método se llama Claro.</p>
-        <a class="link" href="/sobre-mi/">Conoce mi historia completa</a>
+        <a class="link" href="/sobre-mi/">Conoce mi historia completa</a> <a class="link" href="/blog/a-que-te-dedicas/" style="margin-left:20px">Lee: cómo explicar a qué te dedicas</a>
       </div>
     </div>
   </section>
@@ -526,9 +600,9 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <p>Una marca clara también se ve. Así me muestro cuando sé quién soy y a quién le hablo.</p>
       </div>
       <div class="gal">
-        <figure data-reveal><img src="img/kael-azul.jpg" width="1024" height="1536" alt="Kael López con traje azul y gafas de aviador, sentado al aire libre" loading="lazy"></figure>
-        <figure data-reveal><img src="img/kael-terraza.jpg" width="853" height="1280" alt="Kael López con saco azul claro y pantalón blanco frente a edificios de Medellín" loading="lazy"></figure>
-        <figure data-reveal><img src="img/kael-halo.jpg" width="853" height="1280" alt="Kael López con saco azul claro sobre fondo negro con luz dorada" loading="lazy"></figure>
+        <figure data-reveal><img src="img/kael-azul.webp" width="1024" height="1536" alt="Kael López con traje azul y gafas de aviador, sentado al aire libre" loading="lazy"></figure>
+        <figure data-reveal><img src="img/kael-terraza.webp" width="853" height="1280" alt="Kael López con saco azul claro y pantalón blanco frente a edificios de Medellín" loading="lazy"></figure>
+        <figure data-reveal><img src="img/kael-halo.webp" width="853" height="1280" alt="Kael López con saco azul claro sobre fondo negro con luz dorada" loading="lazy"></figure>
       </div>
     </div>
   </section>
@@ -553,7 +627,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <label for="f-stop">¿Qué te frena hoy?<textarea id="f-stop" name="stop"></textarea></label>
         <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <button class="btn" type="submit">Enviar mi aplicación</button>
-        <div class="ok" id="ok"><p>Listo, recibimos tu aplicación.</p><p>Para que te respondamos más rápido, envíala también por WhatsApp.</p><a class="btn" id="ok-link" href="https://wa.me/573189623104" rel="noopener">Enviar por WhatsApp</a></div>
+        <div class="ok" id="ok"><p>Listo, recibimos tu aplicación.</p><p>Para que te respondamos más rápido, envíala también por WhatsApp.</p><a target="_blank" class="btn" id="ok-link" href="https://wa.me/573189623104" rel="noopener">Enviar por WhatsApp</a></div>
         <p class="form-foot">¿Prefieres hablar antes? Escríbeme al WhatsApp +57 318 962 3104.</p>
       </form>
     </div>
@@ -561,12 +635,12 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
 
   <section id="preguntas" aria-labelledby="faq-t">
     <div class="wrap faq-grid">
-      <h2 id="faq-t" class="h2">Antes de aplicar.</h2>
+      <h2 id="faq-t" class="h2">Preguntas sobre la mentoría de marca personal.</h2>
       <div id="faq"></div>
     </div>
   </section>
 
-  <section class="night close" aria-labelledby="clo-t"><img class="close-bg" data-speed src="img/kael-sillon.jpg" width="1088" height="1445" alt="" loading="lazy">
+  <section class="night close" aria-labelledby="clo-t"><img class="close-bg" data-speed src="img/kael-sillon.webp" width="1088" height="1445" alt="" loading="lazy">
     <div class="wrap close-row">
       <h2 id="clo-t" class="h2">Deja de construir a ciegas.</h2>
       <div style="display:grid;gap:24px;justify-items:start"><p>Aplica hoy. Revisamos tu caso y te decimos el camino exacto.</p><a class="btn" href="#aplicar">Aplicar a la mentoría</a></div>
@@ -578,8 +652,8 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
   <div class="wrap">
     <div class="foot-cols">
       <div><b>Programas</b><a href="#programas">Método Claro</a><a href="#programas">Mentoría privada</a><a href="/experto">Clase gratis</a></div>
-      <div><b>Contacto</b><a href="https://wa.me/573189623104" rel="noopener">WhatsApp +57 318 962 3104</a><a href="/agenda/">Agendar llamada</a><a href="#aplicar">Aplicar</a><a href="/sobre-mi/">Sobre mí</a><a href="/blog/">Blog</a></div>
-      <div><b>Sígueme</b><a href="https://instagram.com/soykaellopez" rel="noopener">Instagram @soykaellopez</a><a href="https://open.spotify.com/show/1FnfUEvcXC6JrKEGm7qd0e" rel="noopener">Podcast en Spotify</a><a href="https://www.youtube.com/@SOYKAELLOPEZ" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/kaellopez" rel="noopener">LinkedIn</a><span>Medellín, Colombia</span></div>
+      <div><b>Contacto</b><a target="_blank" href="https://wa.me/573189623104" rel="noopener">WhatsApp +57 318 962 3104</a><a href="/agenda/">Agendar llamada</a><a href="#aplicar">Aplicar</a><a href="/sobre-mi/">Sobre mí</a><a href="/blog/">Blog</a></div>
+      <div><b>Sígueme</b><a target="_blank" href="https://instagram.com/soykaellopez" rel="noopener">Instagram @soykaellopez</a><a target="_blank" href="https://open.spotify.com/show/1FnfUEvcXC6JrKEGm7qd0e" rel="noopener">Podcast en Spotify</a><a target="_blank" href="https://www.youtube.com/@SOYKAELLOPEZ" rel="noopener">YouTube</a><a target="_blank" href="https://www.linkedin.com/in/kaellopez" rel="noopener">LinkedIn</a><span>Medellín, Colombia</span></div>
     </div>
     <div class="giant" aria-hidden="true">Kael López</div>
     <div class="legal"><span>© 2026 Kael López</span><span><a href="/privacidad.html" style="color:inherit">Política de privacidad</a> · Mentoría de marca personal</span></div>
@@ -592,7 +666,7 @@ const S=["Publicas contenido, pero no te llegan clientes.","Tienes experiencia, 
 const W=[["Identidad","Quién eres y qué lugar quieres ocupar en tu mercado."],["Oferta","Qué vendes, a quién y por qué vale lo que cobras."],["Mensaje","Cómo explicarlo para que tu cliente lo entienda en segundos."],["Contenido","Videos que le hablan a tu cliente, no a tus colegas."],["Captación","Un perfil que convierte seguidores en conversaciones."],["Venta","Conversaciones que cierran sin perseguir a nadie."],["Lanzamiento","Sales al mercado con tu oferta nueva, acompañado."],["Escalado","Qué repetir, qué delegar y cómo crecer sin agotarte."]];
 const SI=["Eres coach, consultor, terapeuta, profesional independiente o empresario.","Ya vendes, pero quieres que tu marca te traiga los clientes.","Estás dispuesto a mostrarte y a grabar contenido.","Quieres un método, no más tips sueltos."];
 const NO=["Buscas resultados sin implementar.","Quieres hacerte viral sin un negocio detrás.","No puedes dedicar unas horas cada semana durante 8 semanas.","Todavía no sabes si quieres emprender."];
-const F=[["¿Por qué trabajar contigo y no con otro mentor?","Porque viví el problema: tuve 190 mil vistas y cero ventas. No te doy más tácticas sueltas. Primero ordenamos tu identidad, tu oferta y tu mensaje; después llegan el contenido, la captación y la venta."],["¿Cuánto tiempo necesito cada semana?","Una sesión grupal por semana, más el tiempo que le dediques a implementar lo de esa semana. En la llamada te decimos cuánto necesita tu caso."],["¿Hay devolución?","En Método Claro, sí, si la pides antes de 7 días. La mentoría privada no tiene devolución."],["¿Cuánto cuesta y cómo pago?","El valor te lo damos en la llamada, después de revisar tu aplicación y tu caso. Es un pago único, por link de pago."],["¿Es online?","Sí. Las sesiones son online, así que puedes estar en cualquier país."]];
+const F=[["¿Por qué trabajar contigo y no con otro mentor?", "Porque viví el problema: muchas vistas y cero ventas. No te doy más tácticas sueltas. Primero ordenamos tu identidad, tu oferta y tu mensaje; después llegan el contenido, la captación y la venta."], ["¿Cómo me ayuda un mentor de marca personal a tener más presencia en línea?", "No te pide publicar más. Primero define contigo quién eres, qué vendes y a quién. Con esa base cada video, perfil y mensaje dice lo mismo, y la gente entiende rápido por qué elegirte."], ["¿Cómo creo mi estrategia de marca personal con un mentor?", "En Método Claro la armamos en 8 semanas: identidad, oferta, mensaje, contenido, captación y venta. Cada semana sales con una parte terminada y una tarea para aplicarla en tu negocio."], ["¿Hay mentoría de marca personal online para emprendedores en Colombia?", "Sí. Trabajo desde Medellín con coaches, consultores, terapeutas y empresarios de Colombia y de otros países. Todo es online: sesiones en vivo, grupo de WhatsApp y mentorías privadas."], ["¿Cuánto tiempo necesito cada semana?", "Una sesión grupal por semana, más el tiempo que le dediques a implementar lo de esa semana. En la llamada te decimos cuánto necesita tu caso."], ["¿Hay devolución?", "En Método Claro, sí, si la pides antes de 7 días. La mentoría privada no tiene devolución."], ["¿Cuánto cuesta y cómo pago?", "El valor te lo damos en la llamada, después de revisar tu aplicación y tu caso. Es un pago único, por link de pago."], ["¿Es online?", "Sí. Las sesiones son online, así que puedes estar en cualquier país."]];
 const $=id=>document.getElementById(id);
 $('checks').innerHTML=S.map((s,i)=>`<li><button class="check" type="button" aria-pressed="false" data-i="${i}"><i aria-hidden="true"></i>${s}</button></li>`).join('');
 $('weeks').innerHTML=W.map(([t,d])=>`<li><h3>${t}</h3><p>${d}</p></li>`).join('');
@@ -646,7 +720,7 @@ window.addEventListener('load',go);
 <script>
 (()=>{const vs=document.querySelectorAll('#tes video');if(!('IntersectionObserver' in window)){vs.forEach(v=>{v.preload='metadata';v.play().catch(()=>{})});return}
 const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});vs.forEach(v=>io.observe(v))
-document.querySelectorAll('#tes .snd').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');const on=v.muted;vs.forEach(o=>{o.muted=true});document.querySelectorAll('#tes .snd').forEach(o=>{o.setAttribute('aria-pressed','false');o.textContent='Activar sonido';o.setAttribute('aria-label','Activar sonido')});if(on){v.muted=false;v.play().catch(()=>{});b.setAttribute('aria-pressed','true');b.textContent='Silenciar';b.setAttribute('aria-label','Silenciar')}}));
+document.querySelectorAll('#tes .snd').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');const on=v.muted;vs.forEach(o=>{o.muted=true});document.querySelectorAll('#tes .snd').forEach(o=>{o.setAttribute('aria-pressed','false');o.dataset.l='Activar sonido';o.setAttribute('aria-label','Activar sonido')});if(on){v.muted=false;v.play().catch(()=>{});b.setAttribute('aria-pressed','true');b.dataset.l='Silenciar';b.setAttribute('aria-label','Silenciar')}}));
 })();
 </script>
 </body>
