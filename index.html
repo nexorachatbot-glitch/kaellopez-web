@@ -447,6 +447,20 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
  ]
 }
 </script>
+<style>
+.bk{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center;max-width:1000px;margin-inline:auto}
+.bk img{width:100%;max-width:380px;margin-inline:auto;box-shadow:0 30px 60px rgba(14,14,14,.35)}
+.bk-copy{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.bk-kicker{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+.night .bk-kicker{color:var(--gold)}
+.bk h1,.bk h2{font-size:clamp(40px,5vw,64px)}
+.bk-sub{font-size:21px;color:var(--muted)}.night .bk-sub,.night .bk-meta{color:var(--muted-n)}
+.bk-price{font:400 32px/1 var(--serif)}
+.bk-meta{font-size:14px;color:var(--muted)}
+.bk-cta{display:flex;flex-wrap:wrap;gap:14px}
+.night .bk-cta .link{align-self:center}
+@media(max-width:760px){.bk{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -590,6 +604,20 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <p>Cuando por fin me mostré, cometí el error que hoy veo en casi todos mis clientes: un video mío se volvió viral y aun así no vendí nada. El problema no era el contenido. Era la base: no tenía claro quién era, qué vendía ni a quién.</p>
         <p>Hoy, desde Medellín, ayudo a coaches, consultores, terapeutas y empresarios a ordenar esa base primero. Por eso mi método se llama Claro.</p>
         <a class="link" href="/sobre-mi/">Conoce mi historia completa</a> <a class="link" href="/blog/a-que-te-dedicas/" style="margin-left:20px">Lee: cómo explicar a qué te dedicas</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="libro" class="night" aria-labelledby="lib-t">
+    <div class="wrap bk">
+      <img src="img/libro-codigo-1.jpg" width="379" height="569" alt="Portada del libro El Código del 1% de Kael López" loading="lazy">
+      <div class="bk-copy">
+        <p class="bk-kicker">Ya disponible</p>
+        <h2 id="lib-t" class="h2">El Código del 1%</h2>
+        <p class="bk-sub">Cómo piensan, deciden y construyen riqueza las personas extraordinarias.</p>
+        <p class="bk-price">USD 14,99</p>
+        <p class="bk-meta">Tapa blanda · 217 páginas · ISBN 979-8-1569-5680-7</p>
+        <div class="bk-cta"><a class="btn" href="https://www.amazon.com/dp/B0HY4HCC22" target="_blank" rel="noopener">Comprar en Amazon</a><a class="link" href="/libro/">Conocer el libro</a></div>
       </div>
     </div>
   </section>
