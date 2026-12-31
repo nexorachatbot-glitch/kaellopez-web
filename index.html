@@ -17,10 +17,10 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 window.klTrack=function(ev,p){try{gtag('event',ev,p||{})}catch(e){}try{if(window.fbq){var m={generate_lead:'Lead',click_agendar:'Schedule',click_whatsapp:'Contact'}[ev];if(m)fbq('track',m,p||{})}}catch(e){}};
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a||!a.href)return;var h=a.href;if(h.indexOf('calendar.app.google')>-1||(a.host===location.host&&/^\/agenda\/?$/.test(a.pathname)))klTrack('click_agendar',{link_url:h});else if(h.indexOf('wa.me')>-1)klTrack('click_whatsapp',{link_url:h})},true);
 </script>
-<meta name="description" content="Mentoría de marca personal para coaches, consultores, terapeutas y empresarios que ya venden y quieren que su marca les traiga los clientes. Método Claro, 8 semanas.">
+<meta name="description" content="¿Publicas y no vendes? En 8 semanas, clientes que te escriben. Mentoría de marca personal para coaches y empresarios. Método Claro, desde Medellín y online.">
 <meta name="theme-color" content="#0E0E0E">
 <meta property="og:title" content="Kael López · Tu marca, en foco">
-<meta property="og:description" content="Mentoría de marca personal para coaches, consultores, terapeutas y empresarios. Método Claro, 8 semanas.">
+<meta property="og:description" content="¿Publicas y no vendes? En 8 semanas, clientes que te escriben. Mentoría de marca personal para coaches y empresarios.">
 <meta property="og:image" content="https://kaellopez.com/thumb.jpg">
 <meta property="og:url" content="https://kaellopez.com/">
 <meta property="og:type" content="website">
