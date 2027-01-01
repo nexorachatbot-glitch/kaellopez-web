@@ -78,8 +78,9 @@ ul.hooks{margin:0;padding-left:20px}ul.hooks li{margin:0 0 8px}
 <div class="screen on" id="s-intro">
 <p class="tag">Gratis · 3 minutos</p>
 <h1>Tu <em>diagnóstico de marca personal</em>, hecho a tu medida</h1>
-<p class="lead">Responde 10 preguntas sobre tu negocio y recibe en minutos un plan pensado para ti, no una guía genérica.</p>
+<p class="lead">Responde 16 preguntas sobre tu negocio y recibe en minutos un plan pensado para ti, no una guía genérica.</p>
 <ul class="list">
+<li>Tu nivel de marca y tu puntaje en identidad, oferta y mensaje</li>
 <li>Tu frase de identidad, lista para tu biografía</li>
 <li>Lo que más te está frenando las ventas hoy</li>
 <li>Tus 3 pilares de contenido y 3 ideas de videos para esta semana</li>
@@ -141,8 +142,22 @@ var Q=[
 {k:'clientes',t:'¿Cómo te llegan los clientes hoy?',type:'opts',o:['Por recomendación','Por mis redes sociales','Por anuncios pagados','Casi no me llegan']},
 {k:'freno',t:'¿Qué es lo que más te frena?',type:'opts',o:['No sé qué publicar','No tengo tiempo para crear contenido','Me cuesta mostrarme en cámara','Publico, pero nadie me compra','No sé cómo vender por mensajes']},
 {k:'respuesta',t:'Cuando alguien te escribe interesado, ¿cuánto tardas en responder?',type:'opts',o:['Menos de 5 minutos','Menos de una hora','Varias horas','Al día siguiente o más']},
-{k:'meta',t:'¿Qué quieres lograr en los próximos 90 días?',h:'Sé concreto: cuántos clientes, qué lanzamiento, qué cambio.',type:'area'}
+{k:'meta',t:'¿Qué quieres lograr en los próximos 90 días?',h:'Sé concreto: cuántos clientes, qué lanzamiento, qué cambio.',type:'area'},
+{k:'s_i1',area:'i',t:'¿Alguien que entra a tu perfil entiende en 5 segundos a quién ayudas y con qué?',h:'Identidad',type:'opts',o:['Sí','A medias','No']},
+{k:'s_i2',area:'i',t:'¿Cuentas tu historia (por qué haces esto) en tu contenido?',h:'Identidad',type:'opts',o:['Sí','A medias','No']},
+{k:'s_o1',area:'o',t:'¿Tienes una oferta con un resultado, un tiempo y un precio definidos?',h:'Oferta',type:'opts',o:['Sí','A medias','No']},
+{k:'s_o2',area:'o',t:'Si alguien te pregunta “¿por qué tú y no otro?”, ¿sabes qué responder?',h:'Oferta',type:'opts',o:['Sí','A medias','No']},
+{k:'s_m1',area:'m',t:'¿Tus videos terminan pidiendo una acción concreta (comentar una palabra, escribirte)?',h:'Mensaje',type:'opts',o:['Sí','A medias','No']},
+{k:'s_m2',area:'m',t:'¿Tus publicaciones hablan del problema de tu cliente con las palabras que él usa?',h:'Mensaje',type:'opts',o:['Sí','A medias','No']}
 ];
+var PTS={'Sí':2,'A medias':1,'No':0};
+function score(){var r={i:0,o:0,m:0};Q.forEach(function(q){if(q.area)r[q.area]+=PTS[A[q.k]]||0});r.t=r.i+r.o+r.m;
+ var low=['Todavía nada','Menos de 500 USD'].indexOf(A.factura)>-1;
+ if(r.t<=4)r.lvl={n:'Marca a ciegas',d:'Todavía no queda claro quién eres, a quién ayudas ni qué vendes. Antes de publicar más, hay que ordenar la base.',cta:'Ver cómo funciona Método Claro',href:'/#programas'};
+ else if(r.t<=8||low)r.lvl={n:'Marca en construcción',d:'Ya tienes piezas importantes, pero todavía no forman un sistema que te traiga clientes de forma constante.',cta:'Aplicar a la próxima edición',href:'/#aplicar'};
+ else r.lvl={n:'Marca lista para vender',d:'Tu base está clara y tu negocio ya factura. Lo que falta es un sistema para que te escriban para comprar.',cta:'Elegir día y hora de mi llamada',href:'/agenda/'};
+ return r}
+function resp(){var o={};Object.keys(A).forEach(function(k){if(k.indexOf('s_')!==0)o[k]=A[k]});return o}
 var A={},i=0,$=function(id){return document.getElementById(id)};
 function show(id){document.querySelectorAll('.screen').forEach(function(s){s.classList.toggle('on',s.id===id)});window.scrollTo(0,0)}
 function prog(n){$('bar').style.width=(n*100)+'%'}
@@ -155,7 +170,10 @@ function go(d){var q=Q[i];if(d>0&&!(A[q.k]||'').trim()){$('q-err').textContent='
 $('start').onclick=function(){i=0;show('s-q');render()};$('next').onclick=function(){go(1)};$('back').onclick=function(){go(-1)};
 function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function paint(p,name,demo){var h='';if(demo)h+='<p class="demo">Ejemplo de cómo se ve un plan. El tuyo se arma con tus respuestas.</p>';
- h+='<span class="lvl">Etapa: '+esc(p.nivel)+'</span><h2>'+esc(name)+', este es <em>tu plan</em></h2><p class="lead">'+esc(p.diagnostico)+'</p>';
+ var sc=score();h+='<span class="lvl">Nivel: '+esc(sc.lvl.n)+' · '+sc.t+'/12</span>';
+ h+='<div class="card gold"><p class="k">Tu nivel de marca</p><p class="frase">'+esc(sc.lvl.n)+'</p><p style="margin:8px 0 0">'+esc(sc.lvl.d)+'</p><ul class="hooks" style="margin-top:12px"><li>Identidad: '+sc.i+' de 4</li><li>Oferta: '+sc.o+' de 4</li><li>Mensaje: '+sc.m+' de 4</li></ul></div>';
+ var g=$('go-agenda');g.textContent=sc.lvl.cta;g.href=sc.lvl.href;
+ h+='<h2>'+esc(name)+', este es <em>tu plan</em></h2><p class="lead">'+esc(p.diagnostico)+'</p>';
  h+='<div class="card gold"><p class="k">Tu frase de identidad</p><p class="frase">'+esc(p.fraseIdentidad)+'</p></div>';
  h+='<div class="card"><p class="k">Lo que más te está frenando</p><p style="margin:0">'+esc(p.cuelloDeBotella)+'</p></div>';
  h+='<p class="k" style="margin-top:24px">Tus 3 pilares de contenido</p><div class="pil">'+(p.pilares||[]).map(function(x){return'<div><b>'+esc(x.nombre)+'</b><p>'+esc(x.idea)+'</p></div>'}).join('')+'</div>';
@@ -165,12 +183,12 @@ function paint(p,name,demo){var h='';if(demo)h+='<p class="demo">Ejemplo de cóm
 $('cf').addEventListener('submit',function(e){e.preventDefault();var name=$('nombre').value.trim(),email=$('email').value.trim(),tel=$('tel').value.trim();
  if(!name){$('c-err').textContent='Escribe tu nombre.';return}if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){$('c-err').textContent='Revisa tu correo.';return}
  if($('hp').value)return;$('c-err').textContent='';show('s-load');
- try{fetch(SHEET,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:name,email:email,tel:tel,plan:'Diagnóstico de marca',what:A.oficio+' | '+A.cliente+' | meta: '+A.meta,rev:A.factura,stop:A.freno,page:location.href,hp:''})}).catch(function(){})}catch(_){}
+ try{fetch(SHEET,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:name,email:email,tel:tel,plan:'Diagnóstico de marca · '+score().lvl.n+' ('+score().t+'/12)',what:A.oficio+' | '+A.cliente+' | meta: '+A.meta,rev:A.factura,stop:A.freno,page:location.href,hp:''})}).catch(function(){})}catch(_){}
  if($('clase').checked){var b=new URLSearchParams();b.append('NOMBRE',name);b.append('EMAIL',email);b.append('email_address_check','');b.append('locale','es');try{fetch(BREVO_FORM,{method:'POST',mode:'no-cors',body:b}).catch(function(){})}catch(_){};$('go-clase').style.display='none'}
  klTrack('generate_lead',{content_name:'diagnostico-marca'});
- fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nombre:name,respuestas:A,hp:''})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'error');return j})})
+ fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nombre:name,respuestas:resp(),hp:''})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'error');return j})})
  .then(function(j){paint(j.plan,name,false)}).catch(function(err){show('s-contact');$('c-err').textContent=(err&&err.message&&err.message!=='Failed to fetch'?err.message:'No pudimos generar tu plan ahora.')+' Intenta de nuevo en un momento.'})});
 $('go-agenda').onclick=function(){klTrack('click_agendar',{content_name:'diagnostico-marca'})};
-if(/[?&]demo=1/.test(location.search)){paint({nivel:'Construcción',diagnostico:'Tienes un servicio que ya funciona y clientes que llegan por recomendación, pero tus redes todavía no explican con claridad a quién ayudas, así que la gente te ve y no te escribe.',fraseIdentidad:'Ayudo a mamás emprendedoras a vender su primer programa en línea sin pasar el día entero en redes.',cuelloDeBotella:'Respondes los mensajes horas después. Quien escribe interesado se enfría antes de que le contestes, y por eso sientes que “nadie compra”.',pilares:[{nombre:'Tu historia',idea:'Cómo pasaste de hacerlo todo sola a tener un método. Conecta y genera confianza.'},{nombre:'Errores que frenan',idea:'Lo que hacen las mamás que intentan vender y no lo logran. Te da autoridad.'},{nombre:'Resultados',idea:'Lo que cambia en tus clientas, con su permiso. Convierte.'}],ideasVideos:['“Si eres mamá y quieres vender en línea, deja de hacer esto”','“Así organicé mi semana para crear contenido en solo 2 horas”','“Lo que nadie te dice de lanzar tu primer programa”'],pasos:['Pon tu frase de identidad en tu biografía de Instagram hoy.','Elige una palabra clave (por ejemplo, PROGRAMA) para que te escriban.','Graba los 3 videos en una sola jornada el miércoles.','Responde cada mensaje en menos de una hora, o activa respuestas automáticas.','El viernes revisa cuántas personas te escribieron y a cuántas les ofreciste una llamada.']},'Ana',true)}
+if(/[?&]demo=1/.test(location.search)){A={factura:'Entre 500 y 2.000 USD',s_i1:'Sí',s_i2:'A medias',s_o1:'A medias',s_o2:'No',s_m1:'Sí',s_m2:'A medias'};paint({nivel:'Construcción',diagnostico:'Tienes un servicio que ya funciona y clientes que llegan por recomendación, pero tus redes todavía no explican con claridad a quién ayudas, así que la gente te ve y no te escribe.',fraseIdentidad:'Ayudo a mamás emprendedoras a vender su primer programa en línea sin pasar el día entero en redes.',cuelloDeBotella:'Respondes los mensajes horas después. Quien escribe interesado se enfría antes de que le contestes, y por eso sientes que “nadie compra”.',pilares:[{nombre:'Tu historia',idea:'Cómo pasaste de hacerlo todo sola a tener un método. Conecta y genera confianza.'},{nombre:'Errores que frenan',idea:'Lo que hacen las mamás que intentan vender y no lo logran. Te da autoridad.'},{nombre:'Resultados',idea:'Lo que cambia en tus clientas, con su permiso. Convierte.'}],ideasVideos:['“Si eres mamá y quieres vender en línea, deja de hacer esto”','“Así organicé mi semana para crear contenido en solo 2 horas”','“Lo que nadie te dice de lanzar tu primer programa”'],pasos:['Pon tu frase de identidad en tu biografía de Instagram hoy.','Elige una palabra clave (por ejemplo, PROGRAMA) para que te escriban.','Graba los 3 videos en una sola jornada el miércoles.','Responde cada mensaje en menos de una hora, o activa respuestas automáticas.','El viernes revisa cuántas personas te escribieron y a cuántas les ofreciste una llamada.']},'Ana',true)}
 </script>
 </body></html>
