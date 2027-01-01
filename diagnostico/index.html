@@ -106,7 +106,6 @@ ul.hooks{margin:0;padding-left:20px}ul.hooks li{margin:0 0 8px}
 <label for="email">Tu correo</label><input id="email" type="email" autocomplete="email" required maxlength="120">
 <label for="tel">WhatsApp (opcional)</label><input id="tel" type="tel" autocomplete="tel" maxlength="30">
 <input id="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-<label class="check"><input type="checkbox" id="clase"> Quiero también la clase gratuita en vivo del jueves 21 de enero: “Cómo conseguir clientes con tu marca personal sin publicar todos los días”.</label>
 <p class="err" id="c-err"></p>
 <button class="btn" type="submit">Ver mi plan</button>
 <p class="small">Al continuar aceptas la <a href="/privacidad.html">política de privacidad</a>. Puedes darte de baja cuando quieras.</p>
@@ -122,7 +121,6 @@ ul.hooks{margin:0;padding-left:20px}ul.hooks li{margin:0 0 8px}
 <div class="cta">
 <button class="btn out" type="button" onclick="window.print()">Guardar mi plan en PDF</button>
 <a class="btn" href="/agenda/" id="go-agenda">Quiero que revisemos mi plan contigo</a>
-<a class="btn out" href="/clase/" id="go-clase">Reservar mi lugar en la clase gratuita</a>
 </div>
 <p class="small">Este plan lo genera nuestro asistente con tus respuestas. Es una guía para empezar, no una promesa de resultados.</p>
 </div>
@@ -130,7 +128,7 @@ ul.hooks{margin:0;padding-left:20px}ul.hooks li{margin:0 0 8px}
 
 <script>
 var ENDPOINT='https://nexoraagentia.lovable.app/api/public/diagnostico-marca';
-var BREVO_FORM='https://06e47698.sibforms.com/serve/MUIFAIpLZRe9E2ZLjUTo1SQiDT2KEWky6_rYt1ssqWtSJs8GAS1JGb7E3C94hVDfrFHGT8e1F30dLGYBq_hA9moM8ZZ9ay90QnmYwvXfrONNCpLA554I8esPuY42Movdn-tpBWQgkpBfL2ChIMxL3s3s-ryt-GaEmEF0-s7M-UjlZsPK5xEgFfYjLYvsHlSZ4XejLgESO-mTuyr4ZA==';
+var BREVO_FORM='https://06e47698.sibforms.com/serve/MUIFAPCcoOqCPelYmlBc3RKEMu9GxGFJnPvXmF-1RxLpDHAsJVtRFg4tBbZ9nalF3r6n3PKsRi7wnmYmUq5SkcE_fgf9xNMuCGBO-cl-q2k3mKUAmJP72ilrTEClPDQDoKkvt4UyqgRWpBSM4J_F79FpiqpUr4Hk8_UTqrrLeL7xsjr4wXuRhmd1c-Z6IwOYEX7sdwZqzdJd7r27CA==';
 var SHEET='https://script.google.com/macros/s/AKfycbwySyD3JmtS-b7Efjxq-_DzFC1TXIhJ0HW-TKZDdQXRjI7J8OwvIFLi2DVkxi7Kg8GaCQ/exec';
 var Q=[
 {k:'oficio',t:'¿A qué te dedicas?',h:'Ejemplo: coach de parejas, nutricionista, agencia de limpieza.',type:'text'},
@@ -184,7 +182,7 @@ $('cf').addEventListener('submit',function(e){e.preventDefault();var name=$('nom
  if(!name){$('c-err').textContent='Escribe tu nombre.';return}if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){$('c-err').textContent='Revisa tu correo.';return}
  if($('hp').value)return;$('c-err').textContent='';show('s-load');
  try{fetch(SHEET,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:name,email:email,tel:tel,plan:'Diagnóstico de marca · '+score().lvl.n+' ('+score().t+'/12)',what:A.oficio+' | '+A.cliente+' | meta: '+A.meta,rev:A.factura,stop:A.freno,page:location.href,hp:''})}).catch(function(){})}catch(_){}
- if($('clase').checked){var b=new URLSearchParams();b.append('NOMBRE',name);b.append('EMAIL',email);b.append('email_address_check','');b.append('locale','es');try{fetch(BREVO_FORM,{method:'POST',mode:'no-cors',body:b}).catch(function(){})}catch(_){};$('go-clase').style.display='none'}
+ (function(){var b=new URLSearchParams();b.append('NOMBRE',name);b.append('EMAIL',email);b.append('email_address_check','');b.append('locale','es');try{fetch(BREVO_FORM,{method:'POST',mode:'no-cors',body:b}).catch(function(){})}catch(_){}})();
  klTrack('generate_lead',{content_name:'diagnostico-marca'});
  fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nombre:name,respuestas:resp(),hp:''})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'error');return j})})
  .then(function(j){paint(j.plan,name,false)}).catch(function(err){show('s-contact');$('c-err').textContent=(err&&err.message&&err.message!=='Failed to fetch'?err.message:'No pudimos generar tu plan ahora.')+' Intenta de nuevo en un momento.'})});
