@@ -17,10 +17,10 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 window.klTrack=function(ev,p){try{gtag('event',ev,p||{})}catch(e){}try{if(window.fbq){var m={generate_lead:'Lead',click_agendar:'Schedule',click_whatsapp:'Contact'}[ev];if(m)fbq('track',m,p||{})}}catch(e){}};
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a||!a.href)return;var h=a.href;if(h.indexOf('calendar.app.google')>-1||(a.host===location.host&&/^\/agenda\/?$/.test(a.pathname)))klTrack('click_agendar',{link_url:h});else if(h.indexOf('wa.me')>-1)klTrack('click_whatsapp',{link_url:h})},true);
 </script>
-<meta name="description" content="El Código del 1%, el libro de Kael López: cómo piensan, deciden y construyen riqueza las personas extraordinarias. Tapa blanda en Amazon. ISBN 979-8-1569-5680-7.">
+<meta name="description" content="El Código del 1%, el libro de Kael López: cómo piensan, deciden y construyen riqueza las personas extraordinarias. Tapa blanda y Kindle en Amazon, también en inglés (The 1% Code). ISBN 979-8-1569-5680-7.">
 <meta name="theme-color" content="#0E0E0E">
 <meta property="og:title" content="El Código del 1% · El libro de Kael López">
-<meta property="og:description" content="El Código del 1%, el libro de Kael López: cómo piensan, deciden y construyen riqueza las personas extraordinarias. Tapa blanda en Amazon. ISBN 979-8-1569-5680-7.">
+<meta property="og:description" content="El Código del 1%, el libro de Kael López: cómo piensan, deciden y construyen riqueza las personas extraordinarias. Tapa blanda y Kindle en Amazon, también en inglés (The 1% Code). ISBN 979-8-1569-5680-7.">
 <meta property="og:image" content="https://kaellopez.com/img/libro-codigo-1.jpg">
 <meta property="og:url" content="https://kaellopez.com/libro/">
 <meta property="og:type" content="book">
@@ -310,6 +310,11 @@ header .brand,header nav a:not(.btn){color:var(--ink)!important}
         <p class="bk-price">USD 14,99</p>
         <p class="bk-meta">Tapa blanda · 217 páginas · ISBN 979-8-1569-5680-7</p>
         <div class="bk-cta"><a class="btn" href="https://www.amazon.com/dp/B0HY4HCC22" target="_blank" rel="noopener">Comprar en Amazon</a><a class="btn" href="/agenda/">Agendar una llamada</a></div>
+        <div class="bk-ed">
+          <p class="bk-kicker" style="margin-top:10px">Otras ediciones</p>
+          <p><strong>Kindle en español</strong> · USD 6,99 · <a class="link" href="https://www.amazon.com/dp/B0HY5B2HGF" target="_blank" rel="noopener">Ver en Amazon</a></p>
+          <p><strong>The 1% Code</strong> · English edition · Kindle · USD 9,99 · <a class="link" href="https://www.amazon.com/dp/B0HYNTPK5H" target="_blank" rel="noopener" hreflang="en">View on Amazon</a></p>
+        </div>
       </div>
     </div>
   </section>
