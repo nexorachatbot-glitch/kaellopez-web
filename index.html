@@ -170,7 +170,7 @@ a{color:inherit}
 .wrap{width:min(var(--max),100% - 2*var(--pad));margin-inline:auto}
 .night{background:var(--night);color:var(--cream)}
 .tone{background:var(--tone)}
-section{padding-block:clamp(64px,8vw,120px)}
+section{padding-block:clamp(56px,6vw,96px)}
 .h2{font-size:clamp(40px,5.6vw,84px)}
 .lead{font-size:clamp(18px,1.5vw,21px);max-width:44ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;background:var(--ink);color:var(--cream);font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:background-color .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
@@ -189,10 +189,10 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 @media(max-width:760px){nav a:not(.btn){display:none}}
 
 /* hero */
-.hero{min-height:100svh;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
-.hero-copy{display:flex;flex-direction:column;justify-content:flex-end;gap:28px;padding:140px var(--pad) clamp(48px,7vw,96px)}
+.hero{min-height:88svh;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;gap:26px;padding:120px var(--pad) clamp(40px,5vw,72px)}
 .hero h1 .kick{display:block;font:600 13px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:18px}
-.hero h1{font-size:clamp(44px,5.4vw,92px);line-height:.98;letter-spacing:-.03em}
+.hero h1{font-size:clamp(42px,5vw,84px);line-height:1.02;letter-spacing:-.02em;font-weight:600}
 .hero .lead{color:var(--muted)}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px}
 .hero-meta{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;color:var(--muted);padding-top:12px}
@@ -206,9 +206,9 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 .man-img{margin:0;overflow:hidden;aspect-ratio:3/4}.man-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 @media(max-width:900px){.man-grid{grid-template-columns:1fr}.man-img{aspect-ratio:4/5}}
 .manifesto p{font:400 clamp(26px,3.1vw,44px)/1.28 var(--serif);letter-spacing:-.01em;max-width:30ch}
-.manifesto .sign{display:flex;align-items:center;gap:18px;margin-top:48px;font-size:15px;color:var(--muted-n)}
+.manifesto .sign{display:flex;align-items:center;gap:18px;margin-top:40px;font-size:15px;color:var(--muted)}
 .manifesto .sign img{width:56px;height:56px;object-fit:cover;object-position:50% 22%;border-radius:50%}
-.manifesto .sign b{color:var(--cream);font-weight:600;display:block}
+.manifesto .sign b{color:var(--ink);font-weight:600;display:block}
 
 /* diagnóstico */
 .diag-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center;margin-top:56px}
@@ -221,7 +221,7 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 .check[aria-pressed=true] i{background:var(--gold)}
 .check[aria-pressed=true] i::after{content:"";width:10px;height:6px;border:solid var(--ink);border-width:0 0 2px 2px;transform:translateY(-1px) rotate(-45deg)}
 .lens{background:var(--ink);color:var(--cream);aspect-ratio:1/1;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(28px,4vw,48px);overflow:hidden}
-.lens-word{font:400 clamp(84px,13vw,210px)/.9 var(--serif);letter-spacing:-.04em;transition:filter .6s var(--ease),opacity .6s var(--ease)}
+.lens-word{font:400 clamp(52px,6.4vw,110px)/.95 var(--serif);letter-spacing:-.04em;transition:filter .6s var(--ease),opacity .6s var(--ease)}
 .lens-out{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
 .lens-out p{font-size:18px;max-width:34ch}
 .lens-out .btn{background:var(--gold);color:var(--ink)}
@@ -245,7 +245,7 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 /* casos */
 .casos-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px 64px}
 .casos-head p{color:var(--muted);max-width:40ch}
-.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:center;margin-top:72px}
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:center;margin-top:48px}
 .big-num{display:grid;gap:4px 0;background:var(--ink);color:var(--cream);padding:clamp(32px,5vw,64px)}.big-num b{font:400 clamp(72px,9vw,150px)/.9 var(--serif);letter-spacing:-.04em}.big-num span{font-size:16px;color:var(--muted-n);margin-bottom:28px}.big-num span:last-child{margin-bottom:0}
 .slot{aspect-ratio:4/5;background:var(--tone);display:grid;place-items:center;padding:32px;text-align:center;color:var(--muted);font-size:15px}
 .case blockquote{margin:0;font:400 clamp(28px,3.2vw,46px)/1.2 var(--serif);letter-spacing:-.01em}
@@ -262,7 +262,7 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 @media(max-width:900px){.case,.more{grid-template-columns:1fr}.slot{aspect-ratio:16/10}}
 
 /* testimonios */
-.tes-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px 64px;margin-top:clamp(96px,12vw,160px)}
+.tes-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px 64px;margin-top:clamp(56px,7vw,104px)}
 .tes-head h3{font-size:clamp(34px,4vw,60px)}
 .tes-head p{color:var(--muted);max-width:38ch}
 .tes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:48px}
@@ -277,15 +277,15 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 @media(max-width:760px){.tes{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);scrollbar-width:none}.tes::-webkit-scrollbar{display:none}.tes figure,.tes figure:nth-child(-n+2){grid-column:auto;scroll-snap-align:start}}
 
 /* para quién */
-.quien-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:64px}
-.quien-grid div{padding:clamp(28px,4vw,52px);background:var(--soft)}
-.quien-grid div:first-child{background:#24221F}
+.quien-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:40px}
+.quien-grid div{padding:clamp(28px,4vw,52px);background:var(--cream)}
+.quien-grid div:first-child{background:var(--ink);color:var(--cream)}
 .quien-grid h3{font-size:clamp(28px,2.6vw,38px);margin-bottom:28px}
 .quien-grid ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:18px}
 .quien-grid li{font-size:17px;padding-left:28px;position:relative}
 .quien-grid li::before{content:"";position:absolute;left:0;top:.7em;width:12px;height:2px;background:var(--gold)}
-.quien-grid div:last-child li{color:var(--muted-n)}
-.quien-grid div:last-child li::before{background:var(--muted-n)}
+.quien-grid div:last-child li{color:var(--muted)}
+.quien-grid div:last-child li::before{background:var(--muted)}
 @media(max-width:760px){.quien-grid{grid-template-columns:1fr}}
 
 /* banda */
@@ -293,7 +293,7 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 .band img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;object-position:50% 38%}
 
 /* programas */
-.prog-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:4px;margin-top:64px}
+.prog-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:4px;margin-top:40px}
 .prog{padding:clamp(32px,4.4vw,64px);display:flex;flex-direction:column;gap:22px}
 .prog.main{background:var(--ink);color:var(--cream)}
 .prog.alt{background:var(--tone)}
@@ -311,7 +311,7 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 @media(max-width:900px){.prog-grid{grid-template-columns:1fr}}
 
 /* sobre */
-.sobre-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,120px);align-items:center}
+.sobre-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,120px);align-items:start}
 .sobre-grid figure{margin:0;overflow:hidden;aspect-ratio:4/5}
 .sobre-grid figure img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .sobre-copy{display:flex;flex-direction:column;gap:22px}
@@ -321,7 +321,7 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 /* galería */
 .gal-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px 64px}
 .gal-head p{color:var(--muted);max-width:36ch}
-.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:64px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:40px}
 .gal figure{margin:0;overflow:hidden;aspect-ratio:3/4;background:var(--tone)}
 .gal img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;transition:transform 1.2s var(--ease)}
 .gal figure:hover img{transform:scale(1.04)}
@@ -461,6 +461,10 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
 .night .bk-cta .link{align-self:center}
 @media(max-width:760px){.bk{grid-template-columns:1fr}}
 .lens-more{margin-top:14px;font-size:15px}
+.case:has(.cmp){grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.case:has(.cmp) blockquote{font-size:clamp(24px,2.3vw,34px)}.cmp{display:grid;grid-template-columns:1fr 1fr;gap:4px}.cmp .big-num{padding:clamp(28px,3.6vw,48px)}.cmp .big-num b{font-size:clamp(40px,4.6vw,76px);white-space:nowrap}.big-num.win{background:var(--gold);color:var(--ink)}.big-num.win span{color:#3b3222}
+@media(max-width:560px){.cmp{grid-template-columns:1fr}}
+.tv .play{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;border:0;background:rgba(14,14,14,.72);color:var(--cream);font-size:26px;cursor:pointer;backdrop-filter:blur(4px)}.tv .play:hover{background:var(--gold);color:var(--ink)}.tv.on .play{opacity:0}.tv.on:hover .play{opacity:1}
+.sobre-links{display:flex;flex-wrap:wrap;gap:12px 28px}
 </style>
 </head>
 <body>
@@ -482,7 +486,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
 <main id="main">
   <section class="hero" aria-labelledby="hero-t">
     <div class="hero-copy">
-      <h1 id="hero-t"><span class="kick">¿Publicas y no vendes?</span><span data-intro style="display:block">En 8 semanas, clientes que te escriben a ti.</span></h1>
+      <h1 id="hero-t"><span class="kick">¿Publicas y no vendes?</span><span style="display:block">En 8 semanas, clientes que te escriben a ti.</span></h1>
       <p class="lead">Ordenamos tu identidad, tu oferta y tu mensaje para que tu marca te traiga clientes, sin perseguir a nadie. Soy Kael López, mentor de marca personal para coaches y empresarios.</p>
       <div class="hero-cta">
         <a class="btn" href="#aplicar">Aplicar a la mentoría</a>
@@ -493,12 +497,12 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
     <div class="hero-media"><img id="hero-img" src="img/kael-hero.webp" width="1024" height="1536" alt="Kael López, mentor de marca personal en Medellín, con traje negro y rosa en la solapa" fetchpriority="high"></div>
   </section>
 
-  <section class="night manifesto" aria-labelledby="man-t">
+  <section class="tone manifesto" aria-labelledby="man-t">
     <div class="wrap man-grid">
       <figure class="man-img" data-reveal><img src="img/kael-luz.webp" width="1024" height="1536" alt="Kael López con traje azul y luz dorada, mirando hacia arriba" loading="lazy"></figure>
       <div>
       <h2 id="man-t" class="skip">Por qué tu marca personal necesita claridad primero</h2>
-      <p data-read>Tuve un video con 192.000 vistas y no entró ni una venta. Las vistas no pagan: lo que paga es que te entiendan. Por eso no te pido publicar más. Primero ordenamos quién eres, qué vendes y a quién; después llega el contenido.</p>
+      <p>Tuve un video con 192.000 vistas y no entró ni una venta. Las vistas no pagan: lo que paga es que te entiendan. Por eso no te pido publicar más. Primero ordenamos quién eres, qué vendes y a quién; después llega el contenido.</p>
       <div class="sign"><img src="img/kael-estudio.webp" width="1024" height="1536" alt="Kael López en su estudio de mentoría de marca personal" loading="lazy"><span><b>Kael López</b>Mentor de marca personal</span></div>
       </div>
     </div>
@@ -513,11 +517,10 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
       <div class="diag-grid">
         <ul class="checks" id="checks"><li><button class="check" type="button" aria-pressed="false" data-i="0"><i aria-hidden="true"></i>Publicas contenido, pero no te llegan clientes.</button></li><li><button class="check" type="button" aria-pressed="false" data-i="1"><i aria-hidden="true"></i>Tienes experiencia, pero tu perfil no la transmite.</button></li><li><button class="check" type="button" aria-pressed="false" data-i="2"><i aria-hidden="true"></i>Cambias de oferta cada mes y no sabes cuál funciona.</button></li><li><button class="check" type="button" aria-pressed="false" data-i="3"><i aria-hidden="true"></i>Vendes a empujones o dependes de referidos.</button></li><li><button class="check" type="button" aria-pressed="false" data-i="4"><i aria-hidden="true"></i>Sabes que podrías cobrar más, pero no te atreves.</button></li></ul>
         <div class="lens" aria-live="polite">
-          <div class="lens-word" id="lens-word">claro</div>
+          <div class="lens-word" id="lens-word">marca personal</div>
           <div class="lens-out">
             <p id="lens-msg">Marca al menos una señal para ver tu diagnóstico.</p>
-            <a class="btn" id="lens-btn" href="#programas">Ver si es para mí</a>
-            <p class="lens-more"><a class="link" href="/diagnostico/">Haz el diagnóstico completo de marca personal (3 minutos)</a></p>
+            <a class="btn" id="lens-btn" href="/diagnostico/">Hacer mi diagnóstico completo</a>
           </div>
         </div>
       </div>
@@ -527,8 +530,8 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
   <section id="metodo" class="tone" aria-labelledby="met-t">
     <div class="wrap metodo-grid">
       <div class="metodo-side">
-        <h2 id="met-t" class="h2">Método Claro.</h2>
-        <p>Tres pasos: aclara tu identidad, arma tu oferta y haz que te escriban. Son ocho semanas y ocho decisiones en orden; por eso el contenido llega en la semana cuatro, no en la primera.</p>
+        <h2 id="met-t" class="h2">Método Claro: estrategia de marca personal.</h2>
+        <p>Tres pasos para tu marca personal: aclara tu identidad, arma tu oferta y haz que te escriban. Son ocho semanas y ocho decisiones en orden; por eso el contenido llega en la semana cuatro, no en la primera.</p>
         <div class="shot" data-reveal><img src="img/kael-cuello.webp" width="1024" height="1536" alt="Kael López, creador del Método Claro de marca personal, con los brazos cruzados junto a una ventana" loading="lazy"></div>
       </div>
       <ol class="weeks" id="weeks"><li><h3>Identidad</h3><p>Quién eres y qué lugar quieres ocupar en tu mercado.</p></li><li><h3>Oferta</h3><p>Qué vendes, a quién y por qué vale lo que cobras.</p></li><li><h3>Mensaje</h3><p>Cómo explicarlo para que tu cliente lo entienda en segundos.</p></li><li><h3>Contenido</h3><p>Videos que le hablan a tu cliente, no a tus colegas.</p></li><li><h3>Captación</h3><p>Un perfil que convierte seguidores en conversaciones.</p></li><li><h3>Venta</h3><p>Conversaciones que cierran sin perseguir a nadie.</p></li><li><h3>Lanzamiento</h3><p>Sales al mercado con tu oferta nueva, acompañado.</p></li><li><h3>Escalado</h3><p>Qué repetir, qué delegar y cómo crecer sin agotarte.</p></li></ol>
@@ -542,29 +545,29 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <p>Antes de enseñarlo, lo viví. Este es mi propio caso.</p>
       </div>
       <div class="case">
-        <div class="big-num"><b>192 mil</b><span>vistas en un video</span><b>0</b><span>ventas</span></div>
+        <div class="cmp"><div class="big-num"><b>192 mil</b><span>vistas en un video</span><b>0</b><span>ventas</span></div><div class="big-num win"><b>500</b><span>vistas en otro video</span><b>USD 11.500</b><span>en ventas</span></div></div>
         <div>
-          <blockquote>“Tuve 192 mil vistas y no vendí nada. Publicar todos los días no me trajo clientes. Lo que vende es la conversación.”</blockquote>
+          <blockquote>“Con 192 mil vistas no vendí nada. Con un video de 500 vistas vendí USD 11.500. La diferencia no fueron las vistas: fue hablarle a la persona correcta.”</blockquote>
           <p class="who">Kael López, antes de crear Método Claro</p>
         </div>
       </div>
       <div class="tes-head">
         <h3>Lo que dicen en sesión.</h3>
-        <p>Momentos reales de llamadas con mis clientes. Toca el botón de sonido para escuchar la música.</p>
+        <p>Momentos reales de llamadas con mis clientes. Toca ▶ en cada uno para verlo.</p>
       </div>
       <div class="tes" id="tes">
-        <figure><div class="tv"><video src="media/testimonios/testimonio-1.mp4" poster="media/testimonios/testimonio-1.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 01</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-2.mp4" poster="media/testimonios/testimonio-2.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 02</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-3.mp4" poster="media/testimonios/testimonio-3.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 03</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-4.mp4" poster="media/testimonios/testimonio-4.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 04</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-5.mp4" poster="media/testimonios/testimonio-5.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido" data-l="Activar sonido"></button></div><figcaption>Sesión real · 05</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-1.mp4" poster="media/testimonios/testimonio-1.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 01</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-2.mp4" poster="media/testimonios/testimonio-2.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 02</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-3.mp4" poster="media/testimonios/testimonio-3.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 03</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-4.mp4" poster="media/testimonios/testimonio-4.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 04</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-5.mp4" poster="media/testimonios/testimonio-5.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 05</figcaption></figure>
       </div>
     </div>
   </section>
 
-  <section class="night" aria-labelledby="qui-t">
+  <section class="tone" aria-labelledby="qui-t">
     <div class="wrap">
-      <h2 id="qui-t" class="h2">Trabajo con pocas personas. Por eso elijo bien.</h2>
+      <h2 id="qui-t" class="h2">Mentoría de marca personal con pocos cupos. Por eso elijo bien.</h2>
       <div class="quien-grid">
         <div><h3>Es para ti si</h3><ul id="si"><li>Eres coach, consultor, terapeuta, profesional independiente o empresario.</li><li>Ya vendes, pero quieres que tu marca te traiga los clientes.</li><li>Estás dispuesto a mostrarte y a grabar contenido.</li><li>Quieres un método, no más tips sueltos.</li></ul></div>
         <div><h3>No es para ti si</h3><ul id="no"><li>Buscas resultados sin implementar.</li><li>Quieres hacerte viral sin un negocio detrás.</li><li>No puedes dedicar unas horas cada semana durante 8 semanas.</li><li>Todavía no sabes si quieres emprender.</li></ul></div>
@@ -605,7 +608,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <p>Durante años fui la mente maestra detrás: construía la estrategia para que brillara otro y yo no daba la cara. Aprendí a la mala que el que no da la cara no es dueño de nada.</p>
         <p>Cuando por fin me mostré, cometí el error que hoy veo en casi todos mis clientes: un video mío se volvió viral y aun así no vendí nada. El problema no era el contenido. Era la base: no tenía claro quién era, qué vendía ni a quién.</p>
         <p>Hoy, desde Medellín, ayudo a coaches, consultores, terapeutas y empresarios a ordenar primero la base de su marca personal. Por eso mi método se llama Claro.</p>
-        <a class="link" href="/sobre-mi/">Conoce mi historia como mentor de marca personal</a> <a class="link" href="/blog/a-que-te-dedicas/" style="margin-left:20px">Lee: cómo explicar a qué te dedicas</a>
+        <div class="sobre-links"><a class="link" href="/sobre-mi/">Conoce mi historia como mentor de marca personal</a><a class="link" href="/blog/a-que-te-dedicas/">Lee: cómo explicar a qué te dedicas</a></div>
       </div>
     </div>
   </section>
@@ -614,13 +617,13 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
   <section aria-labelledby="gal-t">
     <div class="wrap">
       <div class="gal-head">
-        <h2 id="gal-t" class="h2">En foco.</h2>
+        <h2 id="gal-t" class="h2">Marca personal que se ve.</h2>
         <p>Una marca personal clara también se ve. Así me muestro cuando sé quién soy y a quién le hablo.</p>
       </div>
       <div class="gal">
         <figure data-reveal><img src="img/kael-azul.webp" width="1024" height="1536" alt="Kael López con traje azul y gafas de aviador, sentado al aire libre" loading="lazy"></figure>
         <figure data-reveal><img src="img/kael-terraza.webp" width="853" height="1280" alt="Kael López con saco azul claro y pantalón blanco frente a edificios de Medellín" loading="lazy"></figure>
-        <figure data-reveal><img src="img/kael-halo-espejo.webp" width="853" height="1280" alt="Kael López, mentor de marca personal, con saco azul claro sobre fondo negro con luz dorada" loading="lazy"></figure>
+        <figure data-reveal><img src="img/kael-oficina.webp" width="1024" height="1536" alt="Kael López, mentor de marca personal, sentado en una oficina con biblioteca" loading="lazy"></figure>
       </div>
     </div>
   </section>
@@ -701,14 +704,13 @@ const NO=["Buscas resultados sin implementar.","Quieres hacerte viral sin un neg
 const F=[["¿Por qué trabajar contigo y no con otro mentor?", "Porque viví el problema: muchas vistas y cero ventas. No te doy más tácticas sueltas. Primero ordenamos tu identidad, tu oferta y tu mensaje; después llegan el contenido, la captación y la venta."], ["¿Cómo me ayuda un mentor de marca personal a tener más presencia en línea?", "No te pide publicar más. Primero define contigo quién eres, qué vendes y a quién. Con esa base cada video, perfil y mensaje dice lo mismo, y la gente entiende rápido por qué elegirte."], ["¿Cómo creo mi estrategia de marca personal con un mentor?", "En Método Claro la armamos en 8 semanas: identidad, oferta, mensaje, contenido, captación y venta. Cada semana sales con una parte terminada y una tarea para aplicarla en tu negocio."], ["¿Hay mentoría de marca personal online para emprendedores en Colombia?", "Sí. Trabajo desde Medellín con coaches, consultores, terapeutas y empresarios de Colombia y de otros países. Todo es online: sesiones en vivo, grupo de WhatsApp y mentorías privadas."], ["¿Cuánto tiempo necesito cada semana?", "Una sesión grupal por semana, más el tiempo que le dediques a implementar lo de esa semana. En la llamada te decimos cuánto necesita tu caso."], ["¿Hay devolución?", "En Método Claro, sí, si la pides antes de 7 días. La mentoría privada no tiene devolución."], ["¿Cuánto cuesta y cómo pago?", "El valor te lo damos en la llamada, después de revisar tu aplicación y tu caso. Es un pago único, por link de pago."], ["¿Es online?", "Sí. Las sesiones son online, así que puedes estar en cualquier país."]];
 const $=id=>document.getElementById(id);
 
-const word=$('lens-word'),msg=$('lens-msg'),lbtn=$('lens-btn');
+const word=$('lens-word'),msg=$('lens-msg');
 const upd=()=>{const n=document.querySelectorAll('.check[aria-pressed=true]').length;
-  word.style.filter=`blur(${n*3.2}px)`;word.style.opacity=String(1-n*.09);
-  if(!n){msg.textContent='Marca al menos una señal para ver tu nivel.';lbtn.textContent='Ver si es para mí';lbtn.href='#programas';return}
-  if(n==1){msg.textContent='Nivel: marca lista para vender. Tu base está; falta afinar para que te escriban más. La mentoría privada es tu siguiente paso.';lbtn.textContent='Elegir día y hora de mi llamada';lbtn.href='/agenda/';return}
-  if(n<=3){msg.textContent=`Nivel: marca en construcción. ${n} señales: hay piezas borrosas en tu identidad, tu oferta o tu mensaje. Método Claro las ordena en 8 semanas.`;lbtn.textContent='Aplicar a la próxima edición'}
-  else{msg.textContent=`Nivel: marca a ciegas. ${n} señales: así te ven hoy tus clientes, sin foco. Método Claro empieza justo por la base.`;lbtn.textContent='Aplicar a la próxima edición'}
-  lbtn.href='#aplicar'};
+  word.style.filter=`blur(${n*2.4}px)`;word.style.opacity=String(1-n*.09);
+  if(!n){msg.textContent='Marca al menos una señal para ver tu nivel.';return}
+  if(n==1){msg.textContent='Nivel: marca lista para vender. Tu base está; falta afinar para que te escriban más.';return}
+  if(n<=3){msg.textContent=`Nivel: marca en construcción. ${n} señales: hay piezas borrosas en tu identidad, tu oferta o tu mensaje.`;return}
+  msg.textContent=`Nivel: marca a ciegas. ${n} señales: así te ven hoy tus clientes, sin foco.`};
 $('checks').addEventListener('click',e=>{const b=e.target.closest('.check');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');upd()});
 
 document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{$('f-plan').value=a.dataset.plan}));
@@ -724,18 +726,13 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const go=()=>{if(reduce||!window.gsap)return;
   gsap.registerPlugin(ScrollTrigger);
   if(window.Lenis){const l=new Lenis({lerp:.09});l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0)}
-  const h=document.querySelector('[data-intro]');h.innerHTML=h.textContent.split(' ').map(w=>`<span style="display:inline-block;overflow:hidden;vertical-align:top"><span class="w" style="display:inline-block">${w}</span></span>`).join(' ');
   const tl=gsap.timeline({defaults:{ease:'expo.out'}});
   tl.fromTo('#hero-img',{filter:'blur(18px)',scale:1.1},{filter:'blur(0px)',scale:1,duration:2.4,ease:'power2.out'},0)
-    .from('.hero h1 .w',{yPercent:110,duration:1.2,stagger:.07},.25)
     .from('.hero .lead,.hero-cta,.hero-meta',{opacity:0,y:18,duration:.9,stagger:.08},.7)
     .from('header .bar',{opacity:0,duration:.8},.9);
-  const r=document.querySelector('[data-read]');r.innerHTML=r.textContent.split(' ').map(w=>`<span class="rw">${w}</span>`).join(' ');
-  gsap.fromTo('.rw',{opacity:.16},{opacity:1,stagger:.05,ease:'none',scrollTrigger:{trigger:r,start:'top 78%',end:'bottom 48%',scrub:true}});
   gsap.utils.toArray('[data-reveal]').forEach(el=>{gsap.fromTo(el,{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:el,start:'top 82%'}});
     gsap.from(el.querySelector('img'),{scale:1.2,duration:1.8,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 82%'}})});
   gsap.utils.toArray('[data-speed]').forEach(el=>gsap.to(el,{yPercent:-12,ease:'none',scrollTrigger:{trigger:el.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
-  gsap.utils.toArray('section .h2').forEach(el=>gsap.from(el,{y:28,opacity:0,duration:1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
   gsap.from('.giant',{yPercent:40,opacity:0,duration:1.4,ease:'expo.out',scrollTrigger:{trigger:'.giant',start:'top 95%'}});
 };
 window.addEventListener('load',go);
@@ -746,10 +743,8 @@ window.addEventListener('load',go);
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 
 <script>
-(()=>{const vs=document.querySelectorAll('#tes video');if(!('IntersectionObserver' in window)){vs.forEach(v=>{v.preload='metadata';v.play().catch(()=>{})});return}
-const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});vs.forEach(v=>io.observe(v))
-document.querySelectorAll('#tes .snd').forEach(b=>b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');const on=v.muted;vs.forEach(o=>{o.muted=true});document.querySelectorAll('#tes .snd').forEach(o=>{o.setAttribute('aria-pressed','false');o.dataset.l='Activar sonido';o.setAttribute('aria-label','Activar sonido')});if(on){v.muted=false;v.play().catch(()=>{});b.setAttribute('aria-pressed','true');b.dataset.l='Silenciar';b.setAttribute('aria-label','Silenciar')}}));
-})();
+(()=>{const vs=[...document.querySelectorAll('#tes video')];
+document.querySelectorAll('#tes .tv').forEach(t=>{const v=t.querySelector('video'),b=t.querySelector('.play');const tog=()=>{if(v.paused){vs.forEach(o=>{if(o!==v){o.pause();o.parentElement.classList.remove('on');o.parentElement.querySelector('.play').textContent='▶'}});v.muted=false;v.play().catch(()=>{});t.classList.add('on');b.textContent='❚❚'}else{v.pause();t.classList.remove('on');b.textContent='▶'}};b.addEventListener('click',tog);v.addEventListener('click',tog);v.addEventListener('ended',()=>{t.classList.remove('on');b.textContent='▶'})})})();
 </script>
 </body>
 </html>
