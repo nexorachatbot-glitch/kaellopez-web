@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kael López · Mentoría de marca personal</title>
+<title>Mentoría de marca personal en Medellín y online · Kael López</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -154,14 +154,14 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--cream:#F2EDE4;--tone:#E6DFD2;--ink:#0E0E0E;--night:#0E0E0E;--soft:#1A1917;--gold:#C9A96E;--gold-ink:#7A5C2A;--muted:#4A4640;--muted-n:#B9B2A6;--pad:clamp(20px,4vw,56px);--max:1320px;--serif:"Playfair Display",Georgia,"Times New Roman",serif;--sans:Montserrat,"Helvetica Neue",Arial,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
 p{margin:0;text-wrap:pretty}
 a{color:inherit}
 ::selection{background:var(--gold);color:var(--ink)}
@@ -170,7 +170,7 @@ a{color:inherit}
 .wrap{width:min(var(--max),100% - 2*var(--pad));margin-inline:auto}
 .night{background:var(--night);color:var(--cream)}
 .tone{background:var(--tone)}
-section{padding-block:clamp(96px,14vw,200px)}
+section{padding-block:clamp(64px,8vw,120px)}
 .h2{font-size:clamp(40px,5.6vw,84px)}
 .lead{font-size:clamp(18px,1.5vw,21px);max-width:44ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;background:var(--ink);color:var(--cream);font:600 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:background-color .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
@@ -460,6 +460,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
 .bk-cta{display:flex;flex-wrap:wrap;gap:14px}
 .night .bk-cta .link{align-self:center}
 @media(max-width:760px){.bk{grid-template-columns:1fr}}
+.lens-more{margin-top:14px;font-size:15px}
 </style>
 </head>
 <body>
@@ -496,7 +497,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
     <div class="wrap man-grid">
       <figure class="man-img" data-reveal><img src="img/kael-luz.webp" width="1024" height="1536" alt="Kael López con traje azul y luz dorada, mirando hacia arriba" loading="lazy"></figure>
       <div>
-      <h2 id="man-t" class="skip">Por qué la claridad primero</h2>
+      <h2 id="man-t" class="skip">Por qué tu marca personal necesita claridad primero</h2>
       <p data-read>Tuve un video con 192.000 vistas y no entró ni una venta. Las vistas no pagan: lo que paga es que te entiendan. Por eso no te pido publicar más. Primero ordenamos quién eres, qué vendes y a quién; después llega el contenido.</p>
       <div class="sign"><img src="img/kael-estudio.webp" width="1024" height="1536" alt="Kael López en su estudio de mentoría de marca personal" loading="lazy"><span><b>Kael López</b>Mentor de marca personal</span></div>
       </div>
@@ -506,16 +507,17 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
   <section id="diagnostico" aria-labelledby="diag-t">
     <div class="wrap">
       <div class="diag-intro">
-        <h2 id="diag-t" class="h2">¿En qué nivel está tu marca?</h2>
+        <h2 id="diag-t" class="h2">¿En qué nivel está tu marca personal?</h2>
         <p>Marca lo que te pasa y ve tu nivel al instante. Tarda diez segundos.</p>
       </div>
       <div class="diag-grid">
-        <ul class="checks" id="checks"></ul>
+        <ul class="checks" id="checks"><li><button class="check" type="button" aria-pressed="false" data-i="0"><i aria-hidden="true"></i>Publicas contenido, pero no te llegan clientes.</button></li><li><button class="check" type="button" aria-pressed="false" data-i="1"><i aria-hidden="true"></i>Tienes experiencia, pero tu perfil no la transmite.</button></li><li><button class="check" type="button" aria-pressed="false" data-i="2"><i aria-hidden="true"></i>Cambias de oferta cada mes y no sabes cuál funciona.</button></li><li><button class="check" type="button" aria-pressed="false" data-i="3"><i aria-hidden="true"></i>Vendes a empujones o dependes de referidos.</button></li><li><button class="check" type="button" aria-pressed="false" data-i="4"><i aria-hidden="true"></i>Sabes que podrías cobrar más, pero no te atreves.</button></li></ul>
         <div class="lens" aria-live="polite">
           <div class="lens-word" id="lens-word">claro</div>
           <div class="lens-out">
             <p id="lens-msg">Marca al menos una señal para ver tu diagnóstico.</p>
             <a class="btn" id="lens-btn" href="#programas">Ver si es para mí</a>
+            <p class="lens-more"><a class="link" href="/diagnostico/">Haz el diagnóstico completo de marca personal (3 minutos)</a></p>
           </div>
         </div>
       </div>
@@ -529,7 +531,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <p>Tres pasos: aclara tu identidad, arma tu oferta y haz que te escriban. Son ocho semanas y ocho decisiones en orden; por eso el contenido llega en la semana cuatro, no en la primera.</p>
         <div class="shot" data-reveal><img src="img/kael-cuello.webp" width="1024" height="1536" alt="Kael López, creador del Método Claro de marca personal, con los brazos cruzados junto a una ventana" loading="lazy"></div>
       </div>
-      <ol class="weeks" id="weeks"></ol>
+      <ol class="weeks" id="weeks"><li><h3>Identidad</h3><p>Quién eres y qué lugar quieres ocupar en tu mercado.</p></li><li><h3>Oferta</h3><p>Qué vendes, a quién y por qué vale lo que cobras.</p></li><li><h3>Mensaje</h3><p>Cómo explicarlo para que tu cliente lo entienda en segundos.</p></li><li><h3>Contenido</h3><p>Videos que le hablan a tu cliente, no a tus colegas.</p></li><li><h3>Captación</h3><p>Un perfil que convierte seguidores en conversaciones.</p></li><li><h3>Venta</h3><p>Conversaciones que cierran sin perseguir a nadie.</p></li><li><h3>Lanzamiento</h3><p>Sales al mercado con tu oferta nueva, acompañado.</p></li><li><h3>Escalado</h3><p>Qué repetir, qué delegar y cómo crecer sin agotarte.</p></li></ol>
     </div>
   </section>
 
@@ -564,8 +566,8 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
     <div class="wrap">
       <h2 id="qui-t" class="h2">Trabajo con pocas personas. Por eso elijo bien.</h2>
       <div class="quien-grid">
-        <div><h3>Es para ti si</h3><ul id="si"></ul></div>
-        <div><h3>No es para ti si</h3><ul id="no"></ul></div>
+        <div><h3>Es para ti si</h3><ul id="si"><li>Eres coach, consultor, terapeuta, profesional independiente o empresario.</li><li>Ya vendes, pero quieres que tu marca te traiga los clientes.</li><li>Estás dispuesto a mostrarte y a grabar contenido.</li><li>Quieres un método, no más tips sueltos.</li></ul></div>
+        <div><h3>No es para ti si</h3><ul id="no"><li>Buscas resultados sin implementar.</li><li>Quieres hacerte viral sin un negocio detrás.</li><li>No puedes dedicar unas horas cada semana durante 8 semanas.</li><li>Todavía no sabes si quieres emprender.</li></ul></div>
       </div>
     </div>
   </section>
@@ -574,7 +576,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
 
   <section id="programas" aria-labelledby="pro-t">
     <div class="wrap">
-      <h2 id="pro-t" class="h2">Dos formas de trabajar conmigo.</h2>
+      <h2 id="pro-t" class="h2">Dos formas de trabajar tu marca personal conmigo.</h2>
       <div class="prog-grid">
         <article class="prog main">
           <h3>Método Claro</h3>
@@ -602,36 +604,23 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
         <h2 id="sob-t" class="h2">Hola, soy Kael.</h2>
         <p>Durante años fui la mente maestra detrás: construía la estrategia para que brillara otro y yo no daba la cara. Aprendí a la mala que el que no da la cara no es dueño de nada.</p>
         <p>Cuando por fin me mostré, cometí el error que hoy veo en casi todos mis clientes: un video mío se volvió viral y aun así no vendí nada. El problema no era el contenido. Era la base: no tenía claro quién era, qué vendía ni a quién.</p>
-        <p>Hoy, desde Medellín, ayudo a coaches, consultores, terapeutas y empresarios a ordenar esa base primero. Por eso mi método se llama Claro.</p>
-        <a class="link" href="/sobre-mi/">Conoce mi historia completa</a> <a class="link" href="/blog/a-que-te-dedicas/" style="margin-left:20px">Lee: cómo explicar a qué te dedicas</a>
+        <p>Hoy, desde Medellín, ayudo a coaches, consultores, terapeutas y empresarios a ordenar primero la base de su marca personal. Por eso mi método se llama Claro.</p>
+        <a class="link" href="/sobre-mi/">Conoce mi historia como mentor de marca personal</a> <a class="link" href="/blog/a-que-te-dedicas/" style="margin-left:20px">Lee: cómo explicar a qué te dedicas</a>
       </div>
     </div>
   </section>
 
-  <section id="libro" class="night" aria-labelledby="lib-t">
-    <div class="wrap bk">
-      <img src="img/libro-codigo-1.jpg" width="379" height="569" alt="Portada del libro El Código del 1% de Kael López" loading="lazy">
-      <div class="bk-copy">
-        <p class="bk-kicker">Ya disponible</p>
-        <h2 id="lib-t" class="h2">El Código del 1%</h2>
-        <p class="bk-sub">Cómo piensan, deciden y construyen riqueza las personas extraordinarias.</p>
-        <p class="bk-price">USD 14,99</p>
-        <p class="bk-meta">Tapa blanda · 217 páginas · ISBN 979-8-1569-5680-7</p>
-        <div class="bk-cta"><a class="btn" href="https://www.amazon.com/dp/B0HY4HCC22" target="_blank" rel="noopener">Comprar en Amazon</a><a class="link" href="/libro/">Conocer el libro</a></div>
-      </div>
-    </div>
-  </section>
 
   <section aria-labelledby="gal-t">
     <div class="wrap">
       <div class="gal-head">
         <h2 id="gal-t" class="h2">En foco.</h2>
-        <p>Una marca clara también se ve. Así me muestro cuando sé quién soy y a quién le hablo.</p>
+        <p>Una marca personal clara también se ve. Así me muestro cuando sé quién soy y a quién le hablo.</p>
       </div>
       <div class="gal">
         <figure data-reveal><img src="img/kael-azul.webp" width="1024" height="1536" alt="Kael López con traje azul y gafas de aviador, sentado al aire libre" loading="lazy"></figure>
         <figure data-reveal><img src="img/kael-terraza.webp" width="853" height="1280" alt="Kael López con saco azul claro y pantalón blanco frente a edificios de Medellín" loading="lazy"></figure>
-        <figure data-reveal><img src="img/kael-halo.webp" width="853" height="1280" alt="Kael López con saco azul claro sobre fondo negro con luz dorada" loading="lazy"></figure>
+        <figure data-reveal><img src="img/kael-halo-espejo.webp" width="853" height="1280" alt="Kael López, mentor de marca personal, con saco azul claro sobre fondo negro con luz dorada" loading="lazy"></figure>
       </div>
     </div>
   </section>
@@ -665,7 +654,21 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
   <section id="preguntas" aria-labelledby="faq-t">
     <div class="wrap faq-grid">
       <h2 id="faq-t" class="h2">Preguntas sobre la mentoría de marca personal.</h2>
-      <div id="faq"></div>
+      <div id="faq"><details><summary>¿Por qué trabajar contigo y no con otro mentor?</summary><p>Porque viví el problema: muchas vistas y cero ventas. No te doy más tácticas sueltas. Primero ordenamos tu identidad, tu oferta y tu mensaje; después llegan el contenido, la captación y la venta.</p></details><details><summary>¿Cómo me ayuda un mentor de marca personal a tener más presencia en línea?</summary><p>No te pide publicar más. Primero define contigo quién eres, qué vendes y a quién. Con esa base cada video, perfil y mensaje dice lo mismo, y la gente entiende rápido por qué elegirte.</p></details><details><summary>¿Cómo creo mi estrategia de marca personal con un mentor?</summary><p>En Método Claro la armamos en 8 semanas: identidad, oferta, mensaje, contenido, captación y venta. Cada semana sales con una parte terminada y una tarea para aplicarla en tu negocio.</p></details><details><summary>¿Hay mentoría de marca personal online para emprendedores en Colombia?</summary><p>Sí. Trabajo desde Medellín con coaches, consultores, terapeutas y empresarios de Colombia y de otros países. Todo es online: sesiones en vivo, grupo de WhatsApp y mentorías privadas.</p></details><details><summary>¿Cuánto tiempo necesito cada semana?</summary><p>Una sesión grupal por semana, más el tiempo que le dediques a implementar lo de esa semana. En la llamada te decimos cuánto necesita tu caso.</p></details><details><summary>¿Hay devolución?</summary><p>En Método Claro, sí, si la pides antes de 7 días. La mentoría privada no tiene devolución.</p></details><details><summary>¿Cuánto cuesta y cómo pago?</summary><p>El valor te lo damos en la llamada, después de revisar tu aplicación y tu caso. Es un pago único, por link de pago.</p></details><details><summary>¿Es online?</summary><p>Sí. Las sesiones son online, así que puedes estar en cualquier país.</p></details></div>
+    </div>
+  </section>
+
+  <section id="libro" class="tone" aria-labelledby="lib-t">
+    <div class="wrap bk">
+      <img src="img/libro-codigo-1.webp" width="379" height="569" alt="Portada del libro El Código del 1% de Kael López, mentor de marca personal" loading="lazy">
+      <div class="bk-copy">
+        <p class="bk-kicker">Ya disponible</p>
+        <h2 id="lib-t" class="h2">El Código del 1%</h2>
+        <p class="bk-sub">Cómo piensan, deciden y construyen riqueza las personas extraordinarias.</p>
+        <p class="bk-price">USD 14,99</p>
+        <p class="bk-meta">Tapa blanda · 217 páginas · ISBN 979-8-1569-5680-7</p>
+        <div class="bk-cta"><a class="btn" href="https://www.amazon.com/dp/B0HY4HCC22" target="_blank" rel="noopener">Comprar en Amazon</a><a class="link" href="/libro/">Conocer el libro</a></div>
+      </div>
     </div>
   </section>
 
@@ -680,7 +683,7 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
 <footer>
   <div class="wrap">
     <div class="foot-cols">
-      <div><b>Programas</b><a href="#programas">Método Claro</a><a href="#programas">Mentoría privada</a><a href="/experto/">Clase gratis</a><a href="/guia/">Guía gratis</a></div>
+      <div><b>Programas</b><a href="#programas">Método Claro</a><a href="#programas">Mentoría privada</a><a href="/diagnostico/">Diagnóstico de marca personal</a><a href="/guia/">Guía de marca personal</a><a href="/recursos/">Recursos gratis</a></div>
       <div><b>Contacto</b><a target="_blank" href="https://wa.me/573189623104" rel="noopener">WhatsApp +57 318 962 3104</a><a href="/agenda/">Elegir día y hora de mi llamada</a><a href="#aplicar">Aplicar</a><a href="/sobre-mi/">Sobre mí</a><a href="/blog/">Blog</a></div>
       <div><b>Sígueme</b><a target="_blank" href="https://instagram.com/soykaellopez" rel="noopener">Instagram @soykaellopez</a><a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61577566772270">Facebook</a><a target="_blank" href="https://open.spotify.com/show/1FnfUEvcXC6JrKEGm7qd0e" rel="noopener">Podcast en Spotify</a><a target="_blank" href="https://www.youtube.com/@SOYKAELLOPEZ" rel="noopener">YouTube</a><a target="_blank" href="https://www.linkedin.com/in/kaellopez" rel="noopener">LinkedIn</a><a target="_blank" href="https://www.tiktok.com/@kaellopezoficial" rel="noopener">TikTok</a><span>Medellín, Colombia</span></div>
     </div>
@@ -697,11 +700,6 @@ const SI=["Eres coach, consultor, terapeuta, profesional independiente o empresa
 const NO=["Buscas resultados sin implementar.","Quieres hacerte viral sin un negocio detrás.","No puedes dedicar unas horas cada semana durante 8 semanas.","Todavía no sabes si quieres emprender."];
 const F=[["¿Por qué trabajar contigo y no con otro mentor?", "Porque viví el problema: muchas vistas y cero ventas. No te doy más tácticas sueltas. Primero ordenamos tu identidad, tu oferta y tu mensaje; después llegan el contenido, la captación y la venta."], ["¿Cómo me ayuda un mentor de marca personal a tener más presencia en línea?", "No te pide publicar más. Primero define contigo quién eres, qué vendes y a quién. Con esa base cada video, perfil y mensaje dice lo mismo, y la gente entiende rápido por qué elegirte."], ["¿Cómo creo mi estrategia de marca personal con un mentor?", "En Método Claro la armamos en 8 semanas: identidad, oferta, mensaje, contenido, captación y venta. Cada semana sales con una parte terminada y una tarea para aplicarla en tu negocio."], ["¿Hay mentoría de marca personal online para emprendedores en Colombia?", "Sí. Trabajo desde Medellín con coaches, consultores, terapeutas y empresarios de Colombia y de otros países. Todo es online: sesiones en vivo, grupo de WhatsApp y mentorías privadas."], ["¿Cuánto tiempo necesito cada semana?", "Una sesión grupal por semana, más el tiempo que le dediques a implementar lo de esa semana. En la llamada te decimos cuánto necesita tu caso."], ["¿Hay devolución?", "En Método Claro, sí, si la pides antes de 7 días. La mentoría privada no tiene devolución."], ["¿Cuánto cuesta y cómo pago?", "El valor te lo damos en la llamada, después de revisar tu aplicación y tu caso. Es un pago único, por link de pago."], ["¿Es online?", "Sí. Las sesiones son online, así que puedes estar en cualquier país."]];
 const $=id=>document.getElementById(id);
-$('checks').innerHTML=S.map((s,i)=>`<li><button class="check" type="button" aria-pressed="false" data-i="${i}"><i aria-hidden="true"></i>${s}</button></li>`).join('');
-$('weeks').innerHTML=W.map(([t,d])=>`<li><h3>${t}</h3><p>${d}</p></li>`).join('');
-$('si').innerHTML=SI.map(s=>`<li>${s}</li>`).join('');
-$('no').innerHTML=NO.map(s=>`<li>${s}</li>`).join('');
-$('faq').innerHTML=F.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
 const word=$('lens-word'),msg=$('lens-msg'),lbtn=$('lens-btn');
 const upd=()=>{const n=document.querySelectorAll('.check[aria-pressed=true]').length;
