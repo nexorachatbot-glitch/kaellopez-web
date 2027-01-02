@@ -266,14 +266,14 @@ nav .btn{min-height:46px;padding:0 22px;background:var(--cream);color:var(--ink)
 .tes-head h3{font-size:clamp(34px,4vw,60px)}
 .tes-head p{color:var(--muted);max-width:38ch}
 .tes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:48px}
-.tes figure{margin:0;grid-column:span 2;background:#121211}
+.tes figure{margin:0;grid-column:span 3;background:#121211}
 .tes figure:nth-child(-n+2){grid-column:span 3}
 .tes video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#121211}
 .tv{position:relative}
 .snd{position:absolute;right:12px;bottom:12px;min-height:40px;padding:0 16px;border:0;background:rgba(14,14,14,.78);color:var(--cream);font:600 13px/1 var(--sans);cursor:pointer;backdrop-filter:blur(4px)}
 .snd::before{content:attr(data-l)}
 .snd:hover,.snd[aria-pressed=true]{background:var(--gold);color:var(--ink)}
-.tes figcaption{padding:14px 18px 16px;font-size:14px;color:var(--muted-n)}
+.tes figcaption{padding:16px 20px 18px;font:400 18px/1.35 var(--serif);color:var(--cream)}
 @media(max-width:760px){.tes{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);scrollbar-width:none}.tes::-webkit-scrollbar{display:none}.tes figure,.tes figure:nth-child(-n+2){grid-column:auto;scroll-snap-align:start}}
 
 /* para quién */
@@ -553,14 +553,13 @@ footer{background:var(--night);color:var(--cream);padding-bottom:28px;overflow:h
       </div>
       <div class="tes-head">
         <h3>Lo que dicen en sesión.</h3>
-        <p>Momentos reales de llamadas con mis clientes. Toca ▶ en cada uno para verlo.</p>
+        <p>Momentos reales de mis sesiones, con su voz. Toca ▶ para escuchar cada uno.</p>
       </div>
       <div class="tes" id="tes">
-        <figure><div class="tv"><video src="media/testimonios/testimonio-1.mp4" poster="media/testimonios/testimonio-1.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 01</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-2.mp4" poster="media/testimonios/testimonio-2.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 02</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-3.mp4" poster="media/testimonios/testimonio-3.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 03</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-4.mp4" poster="media/testimonios/testimonio-4.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 04</figcaption></figure>
-        <figure><div class="tv"><video src="media/testimonios/testimonio-5.mp4" poster="media/testimonios/testimonio-5.webp" width="960" height="720" playsinline preload="none" aria-label="Video de una sesión de Kael López con un cliente, con música de fondo"></video><button class="play" type="button" aria-label="Reproducir">▶</button></div><figcaption>Sesión real · 05</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-1.mp4" poster="media/testimonios/testimonio-1.webp" width="960" height="720" playsinline preload="none" aria-label="Cliente, en sesión con Kael López: el cambio en su seguridad y sus decisiones"></video><button class="play" type="button" aria-label="Reproducir con sonido">▶</button></div><figcaption>“El cambio se nota en la seguridad y en tomar decisiones.”</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-2.mp4" poster="media/testimonios/testimonio-2.webp" width="960" height="720" playsinline preload="none" aria-label="Cliente, en sesión con Kael López: ser consciente de uno mismo"></video><button class="play" type="button" aria-label="Reproducir con sonido">▶</button></div><figcaption>“Uno tiene que ser consciente de uno mismo, y usted me ayudó en eso.”</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-3.mp4" poster="media/testimonios/testimonio-3.webp" width="960" height="720" playsinline preload="none" aria-label="Kael López en sesión: el crecimiento está en la delegación"></video><button class="play" type="button" aria-label="Reproducir con sonido">▶</button></div><figcaption>“El crecimiento está en la delegación.”</figcaption></figure>
+        <figure><div class="tv"><video src="media/testimonios/testimonio-4.mp4" poster="media/testimonios/testimonio-4.webp" width="960" height="720" playsinline preload="none" aria-label="Cliente, en sesión con Kael López: crear un sistema diario"></video><button class="play" type="button" aria-label="Reproducir con sonido">▶</button></div><figcaption>“Debería crear ese calendario y marcar lo que hice hoy.”</figcaption></figure>
       </div>
     </div>
   </section>
